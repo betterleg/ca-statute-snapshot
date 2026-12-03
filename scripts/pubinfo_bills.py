@@ -187,6 +187,12 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
                 print(json.dumps(r, ensure_ascii=False)[:600])
                 if i >= 2: break
         return None
+    missing = [t for t in ("BILL_TBL", "BILL_VERSION_TBL") if not find_member(z, t + ".dat")]
+    if missing:
+        # Between sessions (early December, before the new Legislature's first bills) the daily file carries no bill
+        # tables. Keep the data on hand and report it instead of failing.
+        log(f"no bill tables in this daily file ({', '.join(missing)} missing); keeping the existing bills")
+        return None
     codes = cfg["codes"]
     names = {n.lower().rsplit("/", 1)[-1]: n for n in z.namelist()}
     def lob_text(v):
@@ -268,7 +274,9 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
 def write(out, recs):
     out = pathlib.Path(out); (out / "changes").mkdir(parents=True, exist_ok=True)
     old = json.loads((out / "index.json").read_text(encoding="utf-8")) if (out / "index.json").exists() else None
-    index = {}
+    # keep bills from sessions this daily file no longer carries (a new two-year session starts every December)
+    sessions = {r["session"] for r in recs.values()}
+    index = {k: v for k, v in (old or {}).items() if k.split()[0] not in sessions}
     for key, r in sorted(recs.items()):
         d = out / r["session"]; d.mkdir(exist_ok=True)
         (d / f'{r["bill"]}.json').write_text(json.dumps(r, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
@@ -280,7 +288,8 @@ def write(out, recs):
     today = dt.date.today().isoformat()
     ch = {"date": today, "new": sorted(k for k in index if old is not None and k not in old),
           "changed": sorted(k for k in index if old and k in old and old[k]["hash"] != index[k]["hash"]),
-          "dropped": sorted(k for k in (old or {}) if k not in index), "first_run": old is None}
+          "dropped": sorted(k for k in (old or {}) if k not in index), "first_run": old is None,
+          "kept_from_earlier_sessions": sum(1 for k in index if k.split()[0] not in sessions)}
     ch["count"] = len(ch["new"]) + len(ch["changed"]) + len(ch["dropped"])
     if ch["count"]: (out / "changes" / f"{today}.json").write_text(json.dumps(ch, indent=1), encoding="utf-8")
     (out / "changes" / "latest.json").write_text(json.dumps(ch, indent=1), encoding="utf-8")
@@ -307,6 +316,7 @@ def main():
             except Exception as e: log("pubinfo_load.zip not available:", e)
         recs = build(zpath, cfg, out, inspect=a.inspect, load_zip=loadz)
         if a.inspect: run["result"] = "inspected"; return
+        if recs is None: run.update(result="no bills in daily file", source=name, last_modified=lm); return
         run.update(result="built", source=name, last_modified=lm, bills=len(recs))
     except BaseException as e:
         run.update(result="failed", error=f"{type(e).__name__}: {e}"); raise
