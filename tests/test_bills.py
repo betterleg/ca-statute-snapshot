@@ -92,7 +92,24 @@ def main():
     assert v[1]["chamber"] == "S" and v[1]["motion"] == "Do pass.", v
     lead = [a for a in ab["authors"] if a["primary"]]; assert lead[0]["name"] == "Bryan" and lead[0]["party"] == "D", ab["authors"]
     assert any(a["contribution"] == "PRINCIPAL_COAUTHOR" and a["name"] == "Wicks" for a in ab["authors"]), ab["authors"]
-    print("bills test passed:", len(idx), "bills; change report", ch["count"])
+    # 3. between sessions the daily file has no bill tables: keep the data, report it, do not fail
+    z3 = OUT / "daily3.zip"
+    with zipfile.ZipFile(z3, "w") as z: z.writestr("bill_version_tbl.sql", VERSION_LOAD); z.writestr("LEGISLATOR_TBL.dat", "")
+    before = (OUT / "index.json").read_text()
+    run(z3)
+    assert json.loads((OUT / "last-run.json").read_text())["result"] == "no bills in daily file"
+    assert (OUT / "index.json").read_text() == before, "index changed on a file without bills"
+    # 4. a new session: the old session's bills stay in the index, the new ones are added
+    z4 = OUT / "daily4.zip"
+    with zipfile.ZipFile(z2) as src, zipfile.ZipFile(z4, "w") as dst:
+        for n in src.namelist():
+            data = src.read(n)
+            dst.writestr(n, data.replace(b"20252026", b"20272028") if n.endswith(".dat") else data)
+    run(z4)
+    idx4 = json.loads((OUT / "index.json").read_text()); ch4 = json.loads((OUT / "changes" / "latest.json").read_text())
+    assert {"20252026 AB1457", "20252026 SB131", "20272028 AB1457", "20272028 SB131"} == set(idx4), idx4.keys()
+    assert not ch4["dropped"] and ch4["kept_from_earlier_sessions"] == 2 and sorted(ch4["new"]) == ["20272028 AB1457", "20272028 SB131"], ch4
+    print("bills test passed:", len(idx), "bills; change report", ch["count"], "; no-bills file and new session handled")
     shutil.rmtree(OUT)
 
 if __name__ == "__main__":
