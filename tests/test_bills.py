@@ -36,9 +36,9 @@ def make_zip(path, variant):
             ("v3", "95", "2025-06-30", "Chaptered by Secretary of State", bill_xml("An act to amend Sections 21080.1 and 21080.47 of the Public Resources Code, and to amend Section 1940 of the Civil Code.",
              [("Sections 21080.1 and 21080.47 of the Public Resources Code are amended to read:", "21080.1", ["(a) The lead agency shall determine."]),
               ("Section 1940 of the Civil Code is amended to read:", "1940", ["Civil Code text, not tracked."])]))]),
-        ("20252026SB1196", "SB", "1196", "684", "Chaptered", [
+        ("20252026SB1196", "SB", "1196", "684" if variant == 2 else "", "Chaptered" if variant == 2 else "In Committee", [
             ("v5", "99", "2026-02-01", "Introduced", bill_xml("An act to amend Section 66313 of the Government Code.", [("Section 66313 of the Government Code is amended to read:", "66313", ["(a) ADU definitions."])])),
-            ("v6", "95", "2026-09-27", "Chaptered by Secretary of State", bill_xml("An act to amend Section 931 of the Public Utilities Code.", [("Section 931 of the Public Utilities Code is amended to read:", "931", ["Energization."])]))]),
+        ] + ([("v6", "95", "2026-09-27", "Chaptered by Secretary of State", bill_xml("An act to amend Section 931 of the Public Utilities Code.", [("Section 931 of the Public Utilities Code is amended to read:", "931", ["Energization."])]))] if variant == 2 else [])),
         ("20252026AB9999", "AB", "9999", "NULL", "In Committee", [
             ("v4", "99", "2026-01-05", "Introduced", bill_xml("An act to amend Section 1940 of the Civil Code.", [("Section 1940 of the Civil Code is amended to read:", "1940", ["Not tracked."])]))]),
     ]
@@ -73,16 +73,28 @@ def main():
     make_zip(z1, 1); make_zip(z2, 2)
     run(z1)
     idx = json.loads((OUT / "index.json").read_text())
-    assert set(idx) == {"20252026 AB1457", "20252026 SB131"}, idx.keys()
+    assert set(idx) == {"20252026 AB1457", "20252026 SB131", "20252026 SB1196"}, idx.keys()
+    assert idx["20252026 SB1196"]["sections"] == ["GOV 66313"] and "amended_out" not in idx["20252026 SB1196"], idx["20252026 SB1196"]
     assert idx["20252026 SB131"]["sections"] == ["PRC 21080.1", "PRC 21080.47"], idx["20252026 SB131"]
     sb = json.loads((OUT / "20252026" / "SB131.json").read_text())
     assert sb["chapter"] == {"year": "2026", "num": "24"} and sb["sections"][0]["paras"] == ["(a) The lead agency shall determine."], sb["sections"]
     assert json.loads((OUT / "changes" / "latest.json").read_text())["first_run"] is True
     bs = sb["bill_sections"]; assert [x["action"] for x in bs] == ["SECTION 1. Sections 21080.1 and 21080.47 of the Public Resources Code are amended to read:", "SECTION 2. Section 1940 of the Civil Code is amended to read:"], bs
     assert bs[0]["paras"][0] == "§21080.1. (a) The lead agency shall determine." and bs[1]["paras"] == ["§1940. Civil Code text, not tracked."], bs
+    (OUT / "20252026" / "AB4242.json").write_text("{}")   # a stale file for a bill the daily file no longer lists
     run(z2)
     ch = json.loads((OUT / "changes" / "latest.json").read_text())
-    assert ch["changed"] == ["20252026 AB1457"] and not ch["new"] and not ch["dropped"], ch
+    assert ch["changed"] == ["20252026 AB1457", "20252026 SB1196"] and not ch["new"] and not ch["dropped"], ch
+    # 2b. SB 1196 was amended to another subject: it stays listed, with no sections and what it used to touch
+    assert ch["amended_out"] == ["20252026 SB1196"] and not ch["back_in_range"], ch
+    sb2 = json.loads((OUT / "20252026" / "SB1196.json").read_text())
+    assert sb2["sections"] == [] and sb2["status"] == "Chaptered" and sb2["latest_version"]["id"] == "v6", sb2
+    ao = sb2["amended_out"]; assert ao["sections"] == [{"code": "GOV", "sec": "66313", "verb": "amended"}] and ao["version"]["id"] == "v6" and ao["date"] == "2026-09-27" and ao["last_version_touching"]["id"] == "v5", ao
+    assert sb2["title"] == "An act to amend Section 931 of the Public Utilities Code." and sb2["bill_sections"][0]["paras"] == ["§931. Energization."], sb2
+    idx2 = json.loads((OUT / "index.json").read_text())
+    assert idx2["20252026 SB1196"]["amended_out"] == {"date": "2026-09-27", "sections": ["GOV 66313"]} and idx2["20252026 SB1196"]["sections"] == [], idx2
+    assert not (OUT / "20252026" / "AB4242.json").exists(), "stale bill file not removed"
+    assert sorted(p.stem for p in (OUT / "20252026").glob("*.json")) == ["AB1457", "SB1196", "SB131"]
     ab = json.loads((OUT / "20252026" / "AB1457.json").read_text())
     assert ab["status"] == "Chaptered" and ab["chapter"]["num"] == "517" and ab["authors"][0]["name"] == "Bryan", ab
     assert ab["sections"][0]["paras"][-1] == "(2) Meaningful involvement." and ab["latest_version"]["id"] == "v2", ab["sections"]
@@ -107,8 +119,9 @@ def main():
             dst.writestr(n, data.replace(b"20252026", b"20272028") if n.endswith(".dat") else data)
     run(z4)
     idx4 = json.loads((OUT / "index.json").read_text()); ch4 = json.loads((OUT / "changes" / "latest.json").read_text())
-    assert {"20252026 AB1457", "20252026 SB131", "20272028 AB1457", "20272028 SB131"} == set(idx4), idx4.keys()
-    assert not ch4["dropped"] and ch4["kept_from_earlier_sessions"] == 2 and sorted(ch4["new"]) == ["20272028 AB1457", "20272028 SB131"], ch4
+    assert {"20252026 AB1457", "20252026 SB131", "20252026 SB1196", "20272028 AB1457", "20272028 SB131", "20272028 SB1196"} == set(idx4), idx4.keys()
+    assert not ch4["dropped"] and ch4["kept_from_earlier_sessions"] == 3 and sorted(ch4["new"]) == ["20272028 AB1457", "20272028 SB1196", "20272028 SB131"], ch4
+    assert (OUT / "20252026" / "SB131.json").exists(), "earlier session's files removed"
     print("bills test passed:", len(idx), "bills; change report", ch["count"], "; no-bills file and new session handled")
     shutil.rmtree(OUT)
 
