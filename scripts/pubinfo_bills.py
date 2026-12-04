@@ -9,7 +9,10 @@ snapshot uses), and writes:
 
   bills/index.json                       "<session> <BILL>" -> status, chapter, latest action, sections, hash
   bills/<session>/<BILL>.json            one file per bill: status, history, authors, versions, digest, and for the
-                                         latest version every tracked section's new text (paragraphs)
+                                         latest version every tracked section's new text (paragraphs). A bill whose
+                                         latest version no longer touches a tracked section stays listed, with no
+                                         sections and "amended_out": the sections it used to touch and the version
+                                         that removed them, so its status keeps updating
   bills/changes/<date>.json, latest.json bills new to the list or changed since the previous run
   bills/last-run.json                    written every run
 
@@ -199,13 +202,15 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
         n = names.get((v or "").lower().rsplit("/", 1)[-1])
         return z.read(n).decode("utf-8", "replace") if n and v.lower().endswith(".lob") else (v or "")
     # 1. every version; keep the bills with a version that touches a tracked section
-    versions, hits = {}, {}
+    versions, hits, xmlref = {}, {}, {}
     for r in read_dat(z, "BILL_VERSION_TBL", lay["BILL_VERSION_TBL"]):
         if (r.get("active_flg") or "Y").strip().upper() not in ("Y", ""): continue
         bid = r["bill_id"].strip()
         x = {"id": r["bill_version_id"].strip(), "num": nn(r.get("version_num")), "date": nn(r.get("bill_version_action_date"))[:10],
              "action": norm(nn(r.get("bill_version_action"))), "subject": norm(nn(r.get("subject"))), "urgency": norm(nn(r.get("urgency")))}
-        xml = lob_text(next((v for k, v in r.items() if k == "bill_xml" or (v or "").lower().endswith(".lob")), ""))
+        ref = next((v for k, v in r.items() if k == "bill_xml" or (v or "").lower().endswith(".lob")), "")
+        xmlref[x["id"]] = ref
+        xml = lob_text(ref)
         secs = bill_sections(xml, set(codes), codes) if xml else []
         if secs:
             hits.setdefault(bid, {})[x["id"]] = {"sections": secs, "title": strip_tags((re.search(r"<(?:\w+:)?Title\b[^>]*>(.*?)</(?:\w+:)?Title>", xml, re.S) or [None, ""])[1]),
@@ -254,18 +259,32 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
         latest_id = (b.get("latest_bill_version_id") or "").strip() or vs[-1]["id"]
         lv = next((v for v in vs if v["id"] == latest_id), vs[-1])
         h = hits[bid].get(lv["id"])
-        if h is None: continue          # only an earlier version touched a tracked section (bill was amended to another subject)
+        out_of_range = None
+        if h is None:
+            # an earlier version touched a tracked section but the latest no longer does (amended to another subject or other sections):
+            # keep following the bill, with no sections, and record what it used to touch and the version that removed them
+            last_hit = max((i for i, v in enumerate(vs) if v["id"] in hits[bid]), default=None)
+            if last_hit is None: continue
+            gone = vs[last_hit + 1] if last_hit + 1 < len(vs) else lv
+            out_of_range = {"sections": [{k: s[k] for k in ("code", "sec", "verb")} for s in hits[bid][vs[last_hit]["id"]]["sections"]],
+                            "last_version_touching": {k: vs[last_hit][k] for k in ("id", "num", "date", "action")},
+                            "version": {k: gone[k] for k in ("id", "num", "date", "action")}, "date": gone["date"]}
+            xml = lob_text(xmlref.get(lv["id"], ""))
+            h = {"sections": [], "title": strip_tags((re.search(r"<(?:\w+:)?Title\b[^>]*>(.*?)</(?:\w+:)?Title>", xml, re.S) or [None, ""])[1]),
+                 "digest": xml_paras((re.search(r"<(?:\w+:)?DigestText\b[^>]*>(.*?)</(?:\w+:)?DigestText>", xml, re.S) or [None, ""])[1]),
+                 "all": all_sections(xml) if xml else []}
         session = (b.get("session_year") or bid[:8]).strip()
         num = f'{(b.get("measure_type") or "").strip()}{(b.get("measure_num") or "").strip()}' or bid[8:]
         hs = sorted(hist.get(bid, []), key=lambda x: (x["date"], int(x["seq"] or 0) if str(x["seq"]).isdigit() else 0))
         chapter = {"year": nn(b.get("chapter_year")), "num": nn(b.get("chapter_num"))} if nn(b.get("chapter_num")) else None
         rec = {"bill_id": bid, "session": session, "bill": num, "status": norm(nn(b.get("current_status")) or nn(b.get("measure_state"))),
-               "location": norm(nn(b.get("current_location"))), "house": nn(b.get("current_house")), "chapter": chapter,
+               "location": norm(nn(b.get("current_location"))), "location_name": places.get(nn(b.get("current_location")), ""), "house": nn(b.get("current_house")), "chapter": chapter,
                "title": h["title"], "subject": lv["subject"], "urgency": lv["urgency"], "latest_version": {k: lv[k] for k in ("id", "num", "date", "action")},
                "authors": authors.get(lv["id"], []), "history": [{"date": x["date"], "action": x["action"], "chamber": x["chamber"]} for x in hs],
                "votes": sorted(votes.get(bid, []), key=lambda v: (v["date"], v["seq"])),
                "versions": [{k: v[k] for k in ("id", "num", "date", "action")} for v in vs], "digest": h["digest"], "sections": h["sections"], "bill_sections": h["all"]}
-        rec["hash"] = sha(json.dumps({k: rec[k] for k in ("status", "chapter", "latest_version", "history", "sections", "votes")}, sort_keys=True))
+        if out_of_range: rec["amended_out"] = out_of_range
+        rec["hash"] = sha(json.dumps({k: rec[k] for k in ("status", "chapter", "latest_version", "history", "sections", "votes", "amended_out") if k in rec}, sort_keys=True))
         recs[f"{session} {num}"] = rec
     write(out, recs)
     return recs
@@ -277,6 +296,10 @@ def write(out, recs):
     # keep bills from sessions this daily file no longer carries (a new two-year session starts every December)
     sessions = {r["session"] for r in recs.values()}
     index = {k: v for k, v in (old or {}).items() if k.split()[0] not in sessions}
+    # a bill this file no longer lists at all: remove its old file so the folder matches the index
+    for s in sessions:
+        for f in (out / s).glob("*.json") if (out / s).is_dir() else []:
+            if f"{s} {f.stem}" not in recs: f.unlink()
     for key, r in sorted(recs.items()):
         d = out / r["session"]; d.mkdir(exist_ok=True)
         (d / f'{r["bill"]}.json').write_text(json.dumps(r, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
@@ -284,16 +307,20 @@ def write(out, recs):
         index[key] = {"status": r["status"], "chapter": r["chapter"], "last_action": last["action"], "last_action_date": last["date"],
                       "sections": sorted({f'{s["code"]} {s["sec"]}' for s in r["sections"]}), "authors": [a["name"] for a in r["authors"] if a["primary"]] or [a["name"] for a in r["authors"]][:1],
                       "title": r["title"], "hash": r["hash"]}
+        if r.get("amended_out"):
+            index[key]["amended_out"] = {"date": r["amended_out"]["date"], "sections": sorted({f'{s["code"]} {s["sec"]}' for s in r["amended_out"]["sections"]})}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     today = dt.date.today().isoformat()
     ch = {"date": today, "new": sorted(k for k in index if old is not None and k not in old),
           "changed": sorted(k for k in index if old and k in old and old[k]["hash"] != index[k]["hash"]),
           "dropped": sorted(k for k in (old or {}) if k not in index), "first_run": old is None,
+          "amended_out": sorted(k for k in index if index[k].get("amended_out") and not (old or {}).get(k, {}).get("amended_out")),
+          "back_in_range": sorted(k for k in index if (old or {}).get(k, {}).get("amended_out") and not index[k].get("amended_out")),
           "kept_from_earlier_sessions": sum(1 for k in index if k.split()[0] not in sessions)}
-    ch["count"] = len(ch["new"]) + len(ch["changed"]) + len(ch["dropped"])
+    ch["count"] = len(ch["new"]) + len(ch["changed"]) + len(ch["dropped"])  # amended_out / back_in_range bills are also in "changed"
     if ch["count"]: (out / "changes" / f"{today}.json").write_text(json.dumps(ch, indent=1), encoding="utf-8")
     (out / "changes" / "latest.json").write_text(json.dumps(ch, indent=1), encoding="utf-8")
-    log(f"bills written: {len(index)}; new {len(ch['new'])}, changed {len(ch['changed'])}, dropped {len(ch['dropped'])}")
+    log(f"bills written: {len(index)}; new {len(ch['new'])}, changed {len(ch['changed'])}, dropped {len(ch['dropped'])}, amended out {len(ch['amended_out'])}")
 
 
 def main():
