@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated": "2026-12-01T03:55:12+00:00",
+ "generated": "2026-12-08T02:56:27+00:00",
  "codes": {
   "GOV": {
    "sections": 1073,
@@ -61,8 +61,8 @@
  "problem_count": 0,
  "note": "Convenience copy of California Code text from the Legislature's pubinfo download. The official text is on leginfo.legislature.ca.gov.",
  "source": {
-  "file": "pubinfo_2025.zip",
-  "last_modified": "Mon, 30 Nov 2026 05:26:04 GMT",
-  "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2025.zip"
+  "file": "pubinfo_2027.zip",
+  "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT",
+  "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip"
  }
 }
