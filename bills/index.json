@@ -3827,5 +3827,19 @@
   ],
   "status": "Chaptered",
   "title": "An act to amend Section 9102 of the Commercial Code, and to amend Section 18007 of, and to add Sections 18025.7 and 18025.8 to, the Health and Safety Code, relating to manufactured housing."
+ },
+ "20272028 AB42": {
+  "authors": [
+   "Schiavo"
+  ],
+  "chapter": null,
+  "hash": "12d5def960d96f09",
+  "last_action": "Read first time. To print.",
+  "last_action_date": "2026-12-07",
+  "sections": [
+   "GOV 66323"
+  ],
+  "status": "Pending Referral",
+  "title": "An act to amend Section 66323 of the Government Code, relating to land use."
  }
 }

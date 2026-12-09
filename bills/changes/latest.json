@@ -1,8 +1,13 @@
 {
- "date": "2026-12-01",
- "new": [],
+ "date": "2026-12-09",
+ "new": [
+  "20272028 AB42"
+ ],
  "changed": [],
  "dropped": [],
  "first_run": false,
- "count": 0
+ "amended_out": [],
+ "back_in_range": [],
+ "kept_from_earlier_sessions": 227,
+ "count": 1
 }

@@ -1,0 +1,120 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Schiavo",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB42",
+ "bill_id": "202720280AB42",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. Section 66323 of the Government Code, as amended by Section 3 of Chapter 791 of the Statutes of 2026, is amended to read:",
+   "paras": [
+    "§66323. (a) Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or, except as provided in subdivision (b), any combination of the following units:",
+    "(1) One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+    "(A) The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure and may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure. An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+    "(B) The space has exterior access from the proposed or existing single-family dwelling.",
+    "(C) The side and rear setbacks are sufficient for fire and safety.",
+    "(D) The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).",
+    "(2) Two detached, new construction, accessory dwelling units that do not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling. A local agency may impose the following conditions on a detached, new construction, accessory dwelling unit:",
+    "(A) A total floor area limitation of not more than 1,200 square feet of livable space.",
+    "(B) A height limitation as provided in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable.",
+    "(3) (A) Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space, including, but not limited to, storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with state building standards for dwellings.",
+    "(B) A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.",
+    "(4) (A) (i) Multiple accessory dwelling units, not to exceed the number specified in clause (iii), as applicable, that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling.",
+    "(ii) A local agency may impose any of the following conditions on an accessory dwelling unit created under this paragraph:",
+    "(I) A total floor area limitation of not more than 1,200 square feet of livable space.",
+    "(II) A height limitation as provided in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable.",
+    "(III) A rear or side yard setback of not more than four feet.",
+    "(iii) (I) On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+    "(II) On a lot with a proposed multifamily dwelling, not more than two detached accessory dwelling units.",
+    "(B) If the existing multifamily dwelling has a rear or side setback of less than four feet, the local agency shall not require any modification of the existing multifamily dwelling as a condition of approving the application to construct an accessory dwelling unit that satisfies the requirements of this paragraph.",
+    "(b) Notwithstanding subdivision (a), a local agency is not required to ministerially approve an application for a building permit to create a junior accessory dwelling unit on the same lot where two detached, new construction, accessory dwelling units have been constructed pursuant to paragraph (2) of subdivision (a).",
+    "(c) A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+    "(d) A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.",
+    "(e) The installation of fire sprinklers shall not be required in an accessory dwelling unit or a junior accessory dwelling unit if sprinklers are not required for the primary residence. The construction of an accessory dwelling unit or a junior accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing multifamily dwelling.",
+    "(f) A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.",
+    "(g) A local agency may require, as part of the application for a permit to create an accessory dwelling unit connected to an onsite wastewater treatment system, a percolation test completed within the last 5 years, or, if the percolation test has been recertified, within the last 10 years."
+   ]
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law, the Planning and Zoning Law, provides for the creation of accessory dwelling units (ADUs) by ordinance, or by ministerial approval if the local agency has not adopted an ordinance. Existing law requires that ordinance to meet certain criteria, including, that the ordinance impose objective standards on ADUs that include parking, height, setback, and maximum size of a unit.",
+  "Existing law requires a local agency to ministerially approve an application for a building permit within a residential or mixed-use zone to create specified ADUs. In this regard, existing law requires a local agency to ministerially approve an application for a building permit for two detached, new construction, accessory dwelling units on a lot with a proposed or existing single-family dwelling subject to specified limitations. Existing law authorizes a local government to impose a total floor area limitation of not more than 800 square feet of livable space on those ADUs.",
+  "This bill would increase the allowable total floor area limitation to 1,200 square feet of livable space on those ADUs.",
+  "Existing law requires a local agency to ministerially approve an application for a building permit for multiple detached ADUs that are located on a lot that has an existing or proposed multifamily dwelling, subject to specified limitations.",
+  "This bill would additionally authorize a local agency to impose specified limitations on the total floor area and height of the detached ADUs subject to the above-described ministerial approval process."
+ ],
+ "hash": "12d5def960d96f09",
+ "history": [
+  {
+   "action": "Read first time. To print.",
+   "chamber": "A",
+   "date": "2026-12-07"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-07",
+  "id": "20270AB4299INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "sections": [
+  {
+   "action": "Section 66323 of the Government Code, as amended by Section 3 of Chapter 791 of the Statutes of 2026, is amended to read:",
+   "code": "GOV",
+   "paras": [
+    "(a) Notwithstanding Sections 66314 to 66322, inclusive, a local agency shall ministerially approve an application for a building permit within a residential or mixed-use zone to create any of the following units, or, except as provided in subdivision (b), any combination of the following units:",
+    "(1) One accessory dwelling unit and one junior accessory dwelling unit per lot with a proposed or existing single-family dwelling if all of the following apply:",
+    "(A) The accessory dwelling unit or junior accessory dwelling unit is within the proposed space of a single-family dwelling or existing space of a single-family dwelling or accessory structure and may include an expansion of not more than 150 square feet beyond the same physical dimensions as the existing accessory structure. An expansion beyond the physical dimensions of the existing accessory structure shall be limited to accommodating ingress and egress.",
+    "(B) The space has exterior access from the proposed or existing single-family dwelling.",
+    "(C) The side and rear setbacks are sufficient for fire and safety.",
+    "(D) The junior accessory dwelling unit complies with the requirements of Article 3 (commencing with Section 66333).",
+    "(2) Two detached, new construction, accessory dwelling units that do not exceed four-foot side and rear yard setbacks for a lot with a proposed or existing single-family dwelling. A local agency may impose the following conditions on a detached, new construction, accessory dwelling unit:",
+    "(A) A total floor area limitation of not more than 1,200 square feet of livable space.",
+    "(B) A height limitation as provided in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable.",
+    "(3) (A) Multiple accessory dwelling units within the portions of existing multifamily dwelling structures that are not used as livable space, including, but not limited to, storage rooms, boiler rooms, passageways, attics, basements, or garages, if each unit complies with state building standards for dwellings.",
+    "(B) A local agency shall allow at least one accessory dwelling unit within an existing multifamily dwelling and shall allow up to 25 percent of the existing multifamily dwelling units.",
+    "(4) (A) (i) Multiple accessory dwelling units, not to exceed the number specified in clause (iii), as applicable, that are located on a lot that has an existing or proposed multifamily dwelling, but are detached from that multifamily dwelling.",
+    "(ii) A local agency may impose any of the following conditions on an accessory dwelling unit created under this paragraph:",
+    "(I) A total floor area limitation of not more than 1,200 square feet of livable space.",
+    "(II) A height limitation as provided in subparagraph (A), (B), or (C) of paragraph (4) of subdivision (b) of Section 66321, as applicable.",
+    "(III) A rear or side yard setback of not more than four feet.",
+    "(iii) (I) On a lot with an existing multifamily dwelling, not more than eight detached accessory dwelling units. However, the number of accessory dwelling units allowable pursuant to this clause shall not exceed the number of existing units on the lot.",
+    "(II) On a lot with a proposed multifamily dwelling, not more than two detached accessory dwelling units.",
+    "(B) If the existing multifamily dwelling has a rear or side setback of less than four feet, the local agency shall not require any modification of the existing multifamily dwelling as a condition of approving the application to construct an accessory dwelling unit that satisfies the requirements of this paragraph.",
+    "(b) Notwithstanding subdivision (a), a local agency is not required to ministerially approve an application for a building permit to create a junior accessory dwelling unit on the same lot where two detached, new construction, accessory dwelling units have been constructed pursuant to paragraph (2) of subdivision (a).",
+    "(c) A local agency shall not impose any objective development or design standard that is not authorized by this section upon any unit that meets the requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).",
+    "(d) A local agency shall not require, as a condition for ministerial approval of a permit application for the creation of an accessory dwelling unit or a junior accessory dwelling unit, the correction of nonconforming zoning conditions.",
+    "(e) The installation of fire sprinklers shall not be required in an accessory dwelling unit or a junior accessory dwelling unit if sprinklers are not required for the primary residence. The construction of an accessory dwelling unit or a junior accessory dwelling unit shall not trigger a requirement for fire sprinklers to be installed in the existing multifamily dwelling.",
+    "(f) A local agency shall require that a rental of the accessory dwelling unit created pursuant to this section be for a term longer than 30 days.",
+    "(g) A local agency may require, as part of the application for a permit to create an accessory dwelling unit connected to an onsite wastewater treatment system, a percolation test completed within the last 5 years, or, if the percolation test has been recertified, within the last 10 years."
+   ],
+   "sec": "66323",
+   "verb": "amended"
+  }
+ ],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "Accessory dwelling units.",
+ "title": "An act to amend Section 66323 of the Government Code, relating to land use.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-07",
+   "id": "20270AB4299INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}

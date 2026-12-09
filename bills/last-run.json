@@ -1,7 +1,8 @@
 {
- "started": "2026-12-08T03:13:00+00:00",
- "result": "no bills in daily file",
- "source": "pubinfo_daily_Mon.zip",
- "last_modified": "Mon, 07 Dec 2026 12:20:10 GMT",
- "finished": "2026-12-08T03:13:04+00:00"
+ "started": "2026-12-09T00:21:30+00:00",
+ "result": "built",
+ "source": "pubinfo_daily_Tue.zip",
+ "last_modified": "Tue, 08 Dec 2026 12:20:10 GMT",
+ "bills": 1,
+ "finished": "2026-12-09T00:21:33+00:00"
 }
