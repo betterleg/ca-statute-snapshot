@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  issues: write                    # posts the daily summary on the "Daily bill changes" issue
 
 concurrency:
   group: statute-snapshot          # never runs at the same time as the weekly statute snapshot (both commit)
@@ -39,6 +40,9 @@ jobs:
           python -c "import ssl; print('Python TLS:', ssl.OPENSSL_VERSION)"
           curl -sSI --max-time 60 https://downloads.leginfo.legislature.ca.gov/ | head -3 || echo "curl could not connect"
 
+      - name: Keep yesterday's bill list (for the daily summary)
+        run: git show HEAD:bills/index.json > "$RUNNER_TEMP/old-index.json" 2>/dev/null || true
+
       - name: Read bills
         run: |
           ARGS=""
@@ -59,3 +63,18 @@ jobs:
             git commit -m "Bills $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      - name: Post the daily summary (subscribers to the issue get it by email)
+        if: success() && github.event.inputs.inspect != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/bills_digest.py --bills bills --old "$RUNNER_TEMP/old-index.json" --out "$RUNNER_TEMP/digest.md"
+          [ -s "$RUNNER_TEMP/digest.md" ] || { echo "No bill changes today."; exit 0; }
+          N=$(gh issue list --state open --search '"Daily bill changes" in:title' --json number,title --jq '[.[] | select(.title == "Daily bill changes")][0].number // empty')
+          if [ -z "$N" ]; then
+            URL=$(gh issue create --title "Daily bill changes" --body "Each day the Legislature's data shows a change, a summary is added here: new bills, bills that moved, bills chaptered or vetoed, and bills amended so they no longer touch a tracked section. Click **Subscribe** (right side) to get each summary by email. Tracker: https://betterleg.github.io/housing-laws-navigator/tracker.html")
+            N=${URL##*/}
+          fi
+          gh issue comment "$N" --body-file "$RUNNER_TEMP/digest.md"

@@ -81,6 +81,7 @@ def main():
     assert json.loads((OUT / "changes" / "latest.json").read_text())["first_run"] is True
     bs = sb["bill_sections"]; assert [x["action"] for x in bs] == ["SECTION 1. Sections 21080.1 and 21080.47 of the Public Resources Code are amended to read:", "SECTION 2. Section 1940 of the Civil Code is amended to read:"], bs
     assert bs[0]["paras"][0] == "§21080.1. (a) The lead agency shall determine." and bs[1]["paras"] == ["§1940. Civil Code text, not tracked."], bs
+    shutil.copy(OUT / "index.json", OUT / "old-index.json")
     (OUT / "20252026" / "AB4242.json").write_text("{}")   # a stale file for a bill the daily file no longer lists
     run(z2)
     ch = json.loads((OUT / "changes" / "latest.json").read_text())
@@ -95,6 +96,12 @@ def main():
     assert idx2["20252026 SB1196"]["amended_out"] == {"date": "2026-09-27", "sections": ["GOV 66313"]} and idx2["20252026 SB1196"]["sections"] == [], idx2
     assert not (OUT / "20252026" / "AB4242.json").exists(), "stale bill file not removed"
     assert sorted(p.stem for p in (OUT / "20252026").glob("*.json")) == ["AB1457", "SB1196", "SB131"]
+    # 2c. daily digest for the GitHub issue
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "bills_digest.py"), "--bills", str(OUT), "--old", str(OUT / "old-index.json"), "--out", str(OUT / "digest.md")], check=True)
+    md = (OUT / "digest.md").read_text()
+    assert "### Chaptered or vetoed (1)" in md and "**AB 1457** (Bryan)" in md and "Ch. 517, Stats. 2026" in md, md
+    assert "### No longer touches tracked sections (1)" in md and "Used to touch Gov. 66313" in md and "SB 1196" in md, md
+    assert "### New bills" not in md and "### Moved" not in md, md
     ab = json.loads((OUT / "20252026" / "AB1457.json").read_text())
     assert ab["status"] == "Chaptered" and ab["chapter"]["num"] == "517" and ab["authors"][0]["name"] == "Bryan", ab
     assert ab["sections"][0]["paras"][-1] == "(2) Meaningful involvement." and ab["latest_version"]["id"] == "v2", ab["sections"]
