@@ -1,21 +1,21 @@
 {
  "schema_version": 1,
- "generated": "2026-12-08T02:56:27+00:00",
+ "generated": "2026-12-15T10:47:09+00:00",
  "codes": {
   "GOV": {
-   "sections": 1073,
-   "versions": 1083,
-   "hash": "0efda2ac2b18ae6f"
+   "sections": 1100,
+   "versions": 1110,
+   "hash": "0f15a596917305cd"
   },
   "HSC": {
    "sections": 150,
-   "versions": 152,
-   "hash": "116166f9f4f8d1cc"
+   "versions": 151,
+   "hash": "ddd4e83a5f689e06"
   },
   "PRC": {
-   "sections": 307,
-   "versions": 307,
-   "hash": "ccf0471fbb4ce22f"
+   "sections": 315,
+   "versions": 315,
+   "hash": "4713c563a572dce5"
   }
  },
  "config": {
@@ -62,7 +62,7 @@
  "note": "Convenience copy of California Code text from the Legislature's pubinfo download. The official text is on leginfo.legislature.ca.gov.",
  "source": {
   "file": "pubinfo_2027.zip",
-  "last_modified": "Mon, 07 Dec 2026 05:22:30 GMT",
+  "last_modified": "Mon, 14 Dec 2026 05:22:27 GMT",
   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_2027.zip"
  }
 }

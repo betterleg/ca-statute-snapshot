@@ -249,11 +249,6 @@
 "effective": "2026-06-29",
 "hash": "0f96680fefc1a3c2",
 "version": "id_4ed4d29a-7a18-11f1-a786-cd68c45e0f7d"
-},
-{
-"effective": "2026-06-29",
-"hash": "9d8e998b817ee039",
-"version": "id_f00b451c-7a18-11f1-a786-cd68c45e0f7d"
 }
 ],
 "GOV 65040.14": [
@@ -275,6 +270,13 @@
 "effective": "2019-10-08",
 "hash": "681e0fa03d8f278d",
 "version": "id_2639dbab-eb69-11e9-8e5a-4bf335f9e292"
+}
+],
+"GOV 65040.18": [
+{
+"effective": "2027-01-01",
+"hash": "bec17f3d33bed630",
+"version": "id_8978fc2d-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65040.2": [
@@ -837,9 +839,9 @@
 ],
 "GOV 65072.2": [
 {
-"effective": "2020-01-01",
-"hash": "34cda0e85f55a188",
-"version": "id_6e26a5c8-1c71-11ea-b366-4d5a39f643ad"
+"effective": "2027-01-01",
+"hash": "bf5d25c0f5112930",
+"version": "id_f0c0588b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65072.5": [
@@ -879,16 +881,16 @@
 ],
 "GOV 65080": [
 {
-"effective": "2026-01-01",
-"hash": "8dcdcb7b7ea0b9e4",
-"version": "id_31083b3b-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "ec847feb91afd92b",
+"version": "id_f1048d7d-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65080.01": [
 {
-"effective": "2009-01-01",
-"hash": "40a1e83e3011f176",
-"version": "id_38120d74-ce9c-11dd-898a-f4578c730531"
+"effective": "2027-01-01",
+"hash": "be6054e60d3f0710",
+"version": "id_f14a490f-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65080.02": [
@@ -1432,9 +1434,9 @@
 ],
 "GOV 65302": [
 {
-"effective": "2026-01-01",
-"hash": "e622b4ce581d234e",
-"version": "id_4f87b141-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "faa9b49847e486af",
+"version": "id_f18ecc21-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65302.01": [
@@ -1684,9 +1686,9 @@
 ],
 "GOV 65400": [
 {
-"effective": "2026-07-13",
-"hash": "f32ecdd71adceff6",
-"version": "id_ee75fe14-7fc9-11f1-bb32-59ebc77cabfb"
+"effective": "2027-01-01",
+"hash": "308d3de36c7a0a7b",
+"version": "id_f1f09b33-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65400.2": [
@@ -2020,9 +2022,9 @@
 ],
 "GOV 65582": [
 {
-"effective": "2025-01-01",
-"hash": "4c261cafb36f1d28",
-"version": "id_c2f097ec-b8c5-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "7a5f516a3952de87",
+"version": "id_f250bc95-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65582.1": [
@@ -2034,9 +2036,16 @@
 ],
 "GOV 65583": [
 {
-"effective": "2026-01-01",
-"hash": "ba5ed00250b6f923",
-"version": "id_6d6dce67-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "196f9af953c5b2c0",
+"version": "id_f2ae6cf7-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 65583.01": [
+{
+"effective": "2027-01-01",
+"hash": "6871afa59ca63e29",
+"version": "id_89fd475f-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65583.05": [
@@ -2048,21 +2057,21 @@
 ],
 "GOV 65583.1": [
 {
-"effective": "2026-06-30",
-"hash": "67d8678f3cabd89c",
-"version": "id_ac049a56-762b-11f1-add4-ed9e66f640c7"
+"effective": "2027-01-01",
+"hash": "f19d751c8c8b9163",
+"version": "id_f30fc6d9-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65583.2": [
 {
-"effective": "2025-01-01",
-"hash": "46ce5d5062ca22c2",
-"version": "id_d9ad3512-b8c5-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "9a44fda536b28df2",
+"version": "id_f36e619b-ee8e-11f1-9e21-d123da306103"
 },
 {
-"effective": "2025-01-01",
-"hash": "420daa58a00235fb",
-"version": "id_e1ccacd4-b8c5-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "cfc5bdca99423487",
+"version": "id_f3eb80dd-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65583.3": [
@@ -2095,16 +2104,16 @@
 ],
 "GOV 65584.03": [
 {
-"effective": "2026-01-01",
-"hash": "3fbc281c4cb36bf8",
-"version": "id_8bb3499d-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "483e3c3230a911cf",
+"version": "id_f45f514f-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65584.04": [
 {
-"effective": "2026-01-01",
-"hash": "9d29a91e3c20d70b",
-"version": "id_95a4741f-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "3ce2cfd5f96e6f9d",
+"version": "id_f4bc6571-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65584.045": [
@@ -2116,9 +2125,9 @@
 ],
 "GOV 65584.05": [
 {
-"effective": "2025-01-01",
-"hash": "73999e5fc47a629e",
-"version": "id_00adcbcc-b8c6-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "dc640655ee565452",
+"version": "id_f51c5fc3-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65584.06": [
@@ -2177,18 +2186,11 @@
 "version": "id_c774ddf4-291f-11d9-878a-d40868cd9c22"
 }
 ],
-"GOV 65584.6": [
-{
-"effective": "2001-01-01",
-"hash": "40f76149a777a7a5",
-"version": "id_c777ea38-291f-11d9-878a-d40868cd9c22"
-}
-],
 "GOV 65585": [
 {
-"effective": "2026-01-01",
-"hash": "9e55bb9a2e961239",
-"version": "id_9fa6b5a1-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "61d57e50f6aa91d9",
+"version": "id_f57925c5-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65585.01": [
@@ -2235,9 +2237,9 @@
 ],
 "GOV 65588": [
 {
-"effective": "2026-01-01",
-"hash": "ba67e634b6993f05",
-"version": "id_b44f67e5-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "7d632df0c1f0507b",
+"version": "id_f5d6af17-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65589": [
@@ -2270,9 +2272,9 @@
 ],
 "GOV 65589.5": [
 {
-"effective": "2026-01-01",
-"hash": "df69a47f13c73212",
-"version": "id_becc7eb7-cfad-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "4409431458b2f941",
+"version": "id_f63549d9-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65589.5.1": [
@@ -2828,6 +2830,13 @@
 "version": "id_c7d525d8-291f-11d9-878a-d40868cd9c22"
 }
 ],
+"GOV 65770": [
+{
+"effective": "2027-01-01",
+"hash": "f39ba1f137744c48",
+"version": "id_5d38b487-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65800": [
 {
 "effective": "NULL",
@@ -2884,6 +2893,13 @@
 "version": "id_63743f66-7cb9-11ed-acb9-a59a0646e1a6"
 }
 ],
+"GOV 65850.05": [
+{
+"effective": "2027-01-01",
+"hash": "eaf22055095ed799",
+"version": "id_8aaa9e61-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65850.1": [
 {
 "effective": "1997-01-01",
@@ -2896,6 +2912,25 @@
 "effective": "2021-07-22",
 "hash": "e076349bae79f530",
 "version": "id_bd2feba1-ebee-11eb-b9f5-ab4283d06f98"
+}
+],
+"GOV 65850.21": [
+{
+"effective": "2027-01-01",
+"hash": "0a57f7dbab77eb74",
+"version": "id_8b502d33-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 65850.22": [
+{
+"effective": "2027-01-01",
+"hash": "5d719ed897a42470",
+"version": "id_8be2a935-ee8e-11f1-9e21-d123da306103"
+},
+{
+"effective": "2027-01-01",
+"hash": "b326bad01f69899d",
+"version": "id_8c710687-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65850.3": [
@@ -2942,21 +2977,21 @@
 ],
 "GOV 65850.7": [
 {
-"effective": "2025-01-01",
-"hash": "2e405b18e9ade691",
-"version": "id_48029980-b8c6-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "5404bc226fe812eb",
+"version": "id_f6978e1b-ee8e-11f1-9e21-d123da306103"
 },
 {
-"effective": "2025-01-01",
-"hash": "7886174378b3c7af",
-"version": "id_4f7381c2-b8c6-11ef-87f5-6bbf55a2195e"
+"effective": "2027-01-01",
+"hash": "93b39c7a4ae41779",
+"version": "id_f712d89d-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65850.71": [
 {
-"effective": "2022-01-01",
-"hash": "f180f46cd930a335",
-"version": "id_37f23b9c-5ea1-11ec-9d2f-c3e210bbbdff"
+"effective": "2027-01-01",
+"hash": "644511392477e204",
+"version": "id_f7839bcf-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65850.72": [
@@ -2964,6 +2999,13 @@
 "effective": "2025-01-01",
 "hash": "6956874ceabaf904",
 "version": "id_0a10e4be-b8c2-11ef-87f5-6bbf55a2195e"
+}
+],
+"GOV 65850.73": [
+{
+"effective": "2027-01-01",
+"hash": "4560ce9607dc9c4c",
+"version": "id_8cfea089-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65850.75": [
@@ -3017,9 +3059,9 @@
 ],
 "GOV 65852.21": [
 {
-"effective": "2026-06-30",
-"hash": "75e7b460cbe82e77",
-"version": "id_b69b2c98-762b-11f1-add4-ed9e66f640c7"
+"effective": "2027-01-01",
+"hash": "847644fe20bb2db0",
+"version": "id_f7dfc591-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65852.24": [
@@ -3070,6 +3112,13 @@
 "effective": "1995-01-01",
 "hash": "921d679a3e3d8769",
 "version": "id_c7de4dc0-291f-11d9-878a-d40868cd9c22"
+}
+],
+"GOV 65852.30": [
+{
+"effective": "2027-01-01",
+"hash": "ce116545ffed62ea",
+"version": "id_8d8d9a1b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65852.35": [
@@ -3214,16 +3263,16 @@
 ],
 "GOV 65863.10": [
 {
-"effective": "2026-01-01",
-"hash": "d25a8316e8bb1b44",
-"version": "id_1fe9f20b-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "e73a9252ce64433b",
+"version": "id_f83cb2a3-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65863.11": [
 {
-"effective": "2026-01-01",
-"hash": "3e7ffb91412e29c9",
-"version": "id_28c2f5cd-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "2f06cc60611b5464",
+"version": "id_f8984025-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65863.12": [
@@ -3284,9 +3333,9 @@
 ],
 "GOV 65863.7": [
 {
-"effective": "2026-01-01",
-"hash": "d0aa4b2c2fd8f260",
-"version": "id_31bc2bbf-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "c7911462c3ca40b2",
+"version": "id_f8f442d7-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65863.8": [
@@ -3548,6 +3597,13 @@
 "version": "id_c7fe587a-291f-11d9-878a-d40868cd9c22"
 }
 ],
+"GOV 65909.3": [
+{
+"effective": "2027-01-01",
+"hash": "2becbcc8634bdfbb",
+"version": "id_8e1ce1cd-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65909.5": [
 {
 "effective": "NULL",
@@ -3585,9 +3641,9 @@
 ],
 "GOV 65912.101": [
 {
-"effective": "2026-01-01",
-"hash": "56512ecbcf5a340b",
-"version": "id_4c0e9ad5-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "59cf47f82d1062ff",
+"version": "id_f94dd489-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65912.102": [
@@ -3690,9 +3746,9 @@
 ],
 "GOV 65912.123": [
 {
-"effective": "2026-01-01",
-"hash": "91f3275d6f92be39",
-"version": "id_67e4006f-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "f9eadea927d9b1d4",
+"version": "id_f9a5b88b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65912.124": [
@@ -3739,9 +3795,9 @@
 ],
 "GOV 65912.157": [
 {
-"effective": "2026-07-16",
-"hash": "0e00876af0ddd92a",
-"version": "id_9d47100c-81f0-11f1-bb32-59ebc77cabfb"
+"effective": "2027-01-01",
+"hash": "bd6275b14062f6f9",
+"version": "id_f9fd9c8d-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65912.158": [
@@ -3767,9 +3823,9 @@
 ],
 "GOV 65912.161": [
 {
-"effective": "2026-01-01",
-"hash": "15291f85e97a57c7",
-"version": "id_a14d1eb7-cfa3-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "4ccec5f424c2b5a8",
+"version": "id_fa404adf-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65912.162": [
@@ -3814,6 +3870,13 @@
 "version": "id_173d0faf-8566-11ee-bcfe-9f16e66157a6"
 }
 ],
+"GOV 65913.13": [
+{
+"effective": "2027-01-01",
+"hash": "29e21167f0f5b43a",
+"version": "id_8e9a4f2f-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65913.16": [
 {
 "effective": "2026-01-01",
@@ -3830,9 +3893,9 @@
 ],
 "GOV 65913.3": [
 {
-"effective": "2025-10-10",
-"hash": "fa07d9df72aedd57",
-"version": "id_e1529386-a884-11f0-b3c2-a99c1f616619"
+"effective": "2027-01-01",
+"hash": "9f4d3a88e0a01bdc",
+"version": "id_fa82d221-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65913.3.1": [
@@ -3851,16 +3914,16 @@
 ],
 "GOV 65913.4": [
 {
-"effective": "2026-01-01",
-"hash": "1b7cd10b8739c567",
-"version": "id_7d6e6027-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "0ccd08941a49ba16",
+"version": "id_fac72e23-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65913.4.5": [
 {
-"effective": "2024-01-01",
-"hash": "0432cedace0f1b4b",
-"version": "id_230f5645-8566-11ee-bcfe-9f16e66157a6"
+"effective": "2027-01-01",
+"hash": "2070457aae3528be",
+"version": "id_fb11a4a5-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65913.5": [
@@ -3907,9 +3970,9 @@
 ],
 "GOV 65914.2": [
 {
-"effective": "2026-01-01",
-"hash": "b2ef443ff111cb10",
-"version": "id_58f8b3dd-cfa6-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "c4ec44683625be87",
+"version": "id_fb5e3e07-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65914.200": [
@@ -3977,9 +4040,9 @@
 ],
 "GOV 65915": [
 {
-"effective": "2026-01-01",
-"hash": "f126d007e10f9d90",
-"version": "id_86d1546b-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "5b7398523d772f25",
+"version": "id_fba35d59-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65915.1": [
@@ -4003,6 +4066,13 @@
 "version": "id_8bdf1f5d-cfae-11f0-bfde-adfc216d767c"
 }
 ],
+"GOV 65915.4": [
+{
+"effective": "2027-01-01",
+"hash": "cd58893d79af8ba9",
+"version": "id_8f139de1-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65915.5": [
 {
 "effective": "2015-01-01",
@@ -4015,6 +4085,13 @@
 "effective": "2023-01-01",
 "hash": "aece79dda711c068",
 "version": "id_97e5ffa8-7cb9-11ed-acb9-a59a0646e1a6"
+}
+],
+"GOV 65915.9": [
+{
+"effective": "2027-01-01",
+"hash": "f552e3a234f2c2c1",
+"version": "id_8f7b1243-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65916": [
@@ -4297,6 +4374,13 @@
 "version": "id_96cee1bc-5b5a-11f0-889e-29cb15d54716"
 }
 ],
+"GOV 65941.3": [
+{
+"effective": "2027-01-01",
+"hash": "4b25f45bd51dd618",
+"version": "id_8fde8f05-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65941.5": [
 {
 "effective": "NULL",
@@ -4390,9 +4474,9 @@
 ],
 "GOV 65950": [
 {
-"effective": "2025-10-11",
-"hash": "ef1fbec90355d524",
-"version": "id_76027970-a87c-11f0-b3c2-a99c1f616619"
+"effective": "2027-01-01",
+"hash": "2210bee97b545626",
+"version": "id_fbf5c31b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65950.1": [
@@ -4626,6 +4710,13 @@
 "version": "id_4f5d1b28-5ea1-11ec-9d2f-c3e210bbbdff"
 }
 ],
+"GOV 65964.7": [
+{
+"effective": "2027-01-01",
+"hash": "206e674dad49339e",
+"version": "id_905f09a7-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 65965": [
 {
 "effective": "2024-01-01",
@@ -4649,9 +4740,16 @@
 ],
 "GOV 65968": [
 {
-"effective": "2022-01-01",
-"hash": "a968e1ba665fa046",
-"version": "id_d5aaf83c-5ea1-11ec-9d2f-c3e210bbbdff"
+"effective": "2027-01-01",
+"hash": "5e7f4a037c829110",
+"version": "id_fc4f06ad-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 65968.5": [
+{
+"effective": "2027-01-01",
+"hash": "503dd9c2e73916d4",
+"version": "id_90de99e9-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 65970": [
@@ -4859,9 +4957,9 @@
 ],
 "GOV 66001": [
 {
-"effective": "2007-01-01",
-"hash": "befc9dbc9da68a6c",
-"version": "id_eb4575c2-8f68-11db-9801-f57d41d6b535"
+"effective": "2027-01-01",
+"hash": "25a4fae775946aec",
+"version": "id_fc918def-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66002": [
@@ -4950,9 +5048,9 @@
 ],
 "GOV 66013": [
 {
-"effective": "2021-01-01",
-"hash": "1495ac6d3d02b60c",
-"version": "id_e714b6bf-39aa-11eb-923f-f1b2d79fc0b2"
+"effective": "2027-01-01",
+"hash": "9e92ec5346c81743",
+"version": "id_fcd351e1-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66014": [
@@ -4967,6 +5065,13 @@
 "effective": "2024-01-01",
 "hash": "a7cf46c553630757",
 "version": "id_af5d759d-8566-11ee-bcfe-9f16e66157a6"
+}
+],
+"GOV 66015.5": [
+{
+"effective": "2027-01-01",
+"hash": "d0f10b6575f67eb3",
+"version": "id_5e53735b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66016": [
@@ -5202,9 +5307,9 @@
 ],
 "GOV 66300": [
 {
-"effective": "2024-01-01",
-"hash": "c4366cca324ecfe4",
-"version": "id_8b37ff77-8573-11ee-bcfe-9f16e66157a6"
+"effective": "2027-01-01",
+"hash": "896efe51129960ad",
+"version": "id_fd17d4f3-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66300.5": [
@@ -5223,9 +5328,9 @@
 ],
 "GOV 66300.6.5": [
 {
-"effective": "2026-01-01",
-"hash": "2a29abd3f9e391eb",
-"version": "id_7d103465-cfa6-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "a4d88a068c012963",
+"version": "id_fd786b85-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66310": [
@@ -5244,9 +5349,9 @@
 ],
 "GOV 66311.5": [
 {
-"effective": "2026-01-01",
-"hash": "cf44ca84176da042",
-"version": "id_b4349199-cfa6-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "cb15d872bb9bace7",
+"version": "id_fdcf6527-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66311.7": [
@@ -5342,9 +5447,9 @@
 ],
 "GOV 66323": [
 {
-"effective": "2026-01-01",
-"hash": "6b732093157d7c6e",
-"version": "id_dad1ffd7-cfae-11f0-bfde-adfc216d767c"
+"effective": "2027-01-01",
+"hash": "51029e87a243d3fb",
+"version": "id_fe2610a9-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66325": [
@@ -5515,6 +5620,55 @@
 "version": "id_b6a746bf-cfa3-11f0-bfde-adfc216d767c"
 }
 ],
+"GOV 66350": [
+{
+"effective": "2027-01-01",
+"hash": "9a08976ba4bf8518",
+"version": "id_60ec6dbf-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.1": [
+{
+"effective": "2027-01-01",
+"hash": "d95b061820c9c107",
+"version": "id_60ec94d1-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.2": [
+{
+"effective": "2027-01-01",
+"hash": "fbba89aed7287afd",
+"version": "id_60ec94d3-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.3": [
+{
+"effective": "2027-01-01",
+"hash": "4836ee91de84953c",
+"version": "id_60ec94d5-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.4": [
+{
+"effective": "2027-01-01",
+"hash": "12c053ac0ce65d0d",
+"version": "id_60ec94d7-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.5": [
+{
+"effective": "2027-01-01",
+"hash": "96d8c4c13b8e4aa6",
+"version": "id_60ec94d9-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66350.6": [
+{
+"effective": "2027-01-01",
+"hash": "c2e88951ec2afa3c",
+"version": "id_60ec94db-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 66410": [
 {
 "effective": "NULL",
@@ -5545,9 +5699,9 @@
 ],
 "GOV 66411.7": [
 {
-"effective": "2026-06-30",
-"hash": "87bf2fe1ed74d97a",
-"version": "id_c94d3efc-762b-11f1-add4-ed9e66f640c7"
+"effective": "2027-01-01",
+"hash": "438dd09172e503a2",
+"version": "id_fe7dcd9b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66412": [
@@ -5755,9 +5909,9 @@
 ],
 "GOV 66426": [
 {
-"effective": "2004-01-01",
-"hash": "58115571b8bb7c70",
-"version": "id_c89716a3-291f-11d9-878a-d40868cd9c22"
+"effective": "2027-01-01",
+"hash": "2c96b23f316ef602",
+"version": "id_fed0335d-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66426.5": [
@@ -6336,9 +6490,9 @@
 ],
 "GOV 66452.5": [
 {
-"effective": "2022-01-01",
-"hash": "8e0c043e534430ec",
-"version": "id_e6bf874c-5ea1-11ec-9d2f-c3e210bbbdff"
+"effective": "2027-01-01",
+"hash": "d9488c245dd2cd98",
+"version": "id_ff21398f-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66452.50": [
@@ -6357,9 +6511,16 @@
 ],
 "GOV 66452.6": [
 {
-"effective": "2022-01-01",
-"hash": "aebbd5c9bec2c218",
-"version": "id_ea27917e-5ea1-11ec-9d2f-c3e210bbbdff"
+"effective": "2027-01-01",
+"hash": "1211b7a0a4626969",
+"version": "id_ff737741-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66452.8": [
+{
+"effective": "2027-01-01",
+"hash": "7b4b1461062ce997",
+"version": "id_913ee25b-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66453": [
@@ -6441,9 +6602,9 @@
 ],
 "GOV 66458": [
 {
-"effective": "1999-09-28",
-"hash": "5804a240eba129aa",
-"version": "id_c90b5c11-291f-11d9-878a-d40868cd9c22"
+"effective": "2027-01-01",
+"hash": "0122b194f49af822",
+"version": "id_ffc540c3-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66459": [
@@ -6455,9 +6616,9 @@
 ],
 "GOV 66462": [
 {
-"effective": "1999-01-01",
-"hash": "4bdf29b60c5dfa98",
-"version": "id_c90e6957-291f-11d9-878a-d40868cd9c22"
+"effective": "2027-01-01",
+"hash": "e9866756099d9094",
+"version": "id_00170a45-ee8f-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66462.5": [
@@ -6630,9 +6791,9 @@
 ],
 "GOV 66474.02": [
 {
-"effective": "2019-01-01",
-"hash": "68459a8bbacbb001",
-"version": "id_f6e10dc8-fe90-11e8-86f2-131a21bfb69b"
+"effective": "2027-01-01",
+"hash": "f2edac7ef14271d3",
+"version": "id_006885a7-ee8f-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66474.1": [
@@ -6721,9 +6882,9 @@
 ],
 "GOV 66474.7": [
 {
-"effective": "NULL",
-"hash": "45b35ea4249cbbf9",
-"version": "id_c91dabdf-291f-11d9-878a-d40868cd9c22"
+"effective": "2027-01-01",
+"hash": "fc2b06b1d3217275",
+"version": "id_00ba7639-ee8f-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66474.8": [
@@ -7419,6 +7580,13 @@
 "version": "id_10f0cbe9-1445-11e0-85fe-826b00c4d02a"
 }
 ],
+"GOV 66499.39": [
+{
+"effective": "2027-01-01",
+"hash": "d07897741f0c6668",
+"version": "id_91b9b7ad-ee8e-11f1-9e21-d123da306103"
+}
+],
 "GOV 66499.4": [
 {
 "effective": "NULL",
@@ -7453,6 +7621,27 @@
 "effective": "2026-09-30",
 "hash": "cef912c838deadfa",
 "version": "id_52770795-be8b-11f1-ac76-bdb156c0a031"
+}
+],
+"GOV 66499.45": [
+{
+"effective": "2027-01-01",
+"hash": "3e36d60fb3735ddd",
+"version": "id_638233df-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66499.46": [
+{
+"effective": "2027-01-01",
+"hash": "41f867577b91a4fa",
+"version": "id_638233e1-ee8e-11f1-9e21-d123da306103"
+}
+],
+"GOV 66499.47": [
+{
+"effective": "2027-01-01",
+"hash": "2c68d329d2f2dd80",
+"version": "id_638233e3-ee8e-11f1-9e21-d123da306103"
 }
 ],
 "GOV 66499.5": [
@@ -7716,9 +7905,9 @@
 ],
 "HSC 17021.8": [
 {
-"effective": "2026-01-01",
-"hash": "5dca831a0da1e085",
-"version": "id_6c432c18-c985-11f0-aea3-3b460998bfb4"
+"effective": "2027-01-01",
+"hash": "bddbcdae206b00a9",
+"version": "id_60305da9-ed13-11f1-9e21-d123da306103"
 }
 ],
 "HSC 17022": [
@@ -8043,9 +8232,9 @@
 ],
 "HSC 18007": [
 {
-"effective": "2008-01-01",
-"hash": "00520afec1a36392",
-"version": "id_aeebafe1-aefe-11dc-a2e9-de44b294d059"
+"effective": "2027-01-01",
+"hash": "f06a103c1c22bdf3",
+"version": "id_60b7dd2d-ed13-11f1-9e21-d123da306103"
 }
 ],
 "HSC 50050": [
@@ -8459,11 +8648,6 @@
 "effective": "2026-06-29",
 "hash": "641a2f3d8f371098",
 "version": "id_01e0da30-7a19-11f1-a786-cd68c45e0f7d"
-},
-{
-"effective": "2026-06-29",
-"hash": "aa362e74ea988129",
-"version": "id_721759ba-7a19-11f1-a786-cd68c45e0f7d"
 }
 ],
 "HSC 50093.5": [
@@ -8767,6 +8951,13 @@
 "version": "id_f72be7e0-cb73-11dd-898a-f4578c730531"
 }
 ],
+"PRC 21061.6": [
+{
+"effective": "2027-01-01",
+"hash": "94cf32379afc8035",
+"version": "id_273be568-e44c-11f1-99d4-d3d7f8f1f6b9"
+}
+],
 "PRC 21062": [
 {
 "effective": "NULL",
@@ -8825,16 +9016,16 @@
 ],
 "PRC 21065.5": [
 {
-"effective": "NULL",
-"hash": "0f4f1a45d7a0bf4d",
-"version": "id_886c6ed3-2920-11d9-b7bb-cd362a58083d"
+"effective": "2027-01-01",
+"hash": "2155ca5855794283",
+"version": "id_36ea7b54-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21066": [
 {
-"effective": "1999-01-01",
-"hash": "afcad65e2d191ac8",
-"version": "id_886c6ed5-2920-11d9-b7bb-cd362a58083d"
+"effective": "2027-01-01",
+"hash": "1dafe51b63ce64bf",
+"version": "id_3704ba16-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21067": [
@@ -8954,6 +9145,13 @@
 "effective": "1985-09-25",
 "hash": "e50a743ef76314d0",
 "version": "id_88771d51-2920-11d9-b7bb-cd362a58083d"
+}
+],
+"PRC 21080.08": [
+{
+"effective": "2027-01-01",
+"hash": "fff0722eefaeacaa",
+"version": "id_27751dda-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.085": [
@@ -9084,9 +9282,9 @@
 ],
 "PRC 21080.25": [
 {
-"effective": "2026-01-01",
-"hash": "48cce8c8935d5c5d",
-"version": "id_700e350e-ca57-11f0-aea3-3b460998bfb4"
+"effective": "2027-01-01",
+"hash": "cb1ee039c82ef1dc",
+"version": "id_371e3588-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.26": [
@@ -9119,9 +9317,9 @@
 ],
 "PRC 21080.28.5": [
 {
-"effective": "2026-01-01",
-"hash": "4e675c44fafff1e9",
-"version": "id_70971420-ca57-11f0-aea3-3b460998bfb4"
+"effective": "2027-01-01",
+"hash": "8000b54376adfe79",
+"version": "id_37419c0a-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.29": [
@@ -9203,9 +9401,9 @@
 ],
 "PRC 21080.40": [
 {
-"effective": "2026-01-01",
-"hash": "79eaa64bd843d0a3",
-"version": "id_711c49b2-ca57-11f0-aea3-3b460998bfb4"
+"effective": "2027-01-01",
+"hash": "1197b270a1913312",
+"version": "id_375bdacc-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.42": [
@@ -9217,16 +9415,16 @@
 ],
 "PRC 21080.43": [
 {
-"effective": "2025-06-30",
-"hash": "330c0e439860e1c9",
-"version": "id_4082a294-5b5b-11f0-889e-29cb15d54716"
+"effective": "2027-01-01",
+"hash": "bccd117d5b49ac72",
+"version": "id_377ecc1e-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.44": [
 {
-"effective": "2025-06-30",
-"hash": "cb579617d63a7821",
-"version": "id_42d2ad16-5b5b-11f0-889e-29cb15d54716"
+"effective": "2027-01-01",
+"hash": "2602648e5c7d02b0",
+"version": "id_37a14840-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.45": [
@@ -9292,6 +9490,13 @@
 "version": "id_fb2d539a-577f-11f0-a607-0f9a2a8055f3"
 }
 ],
+"PRC 21080.52": [
+{
+"effective": "2027-01-01",
+"hash": "68ca84371fc6a041",
+"version": "id_27e51dbc-e44c-11f1-99d4-d3d7f8f1f6b9"
+}
+],
 "PRC 21080.55": [
 {
 "effective": "2025-06-30",
@@ -9341,6 +9546,13 @@
 "version": "id_8aca256e-a87c-11f0-b3c2-a99c1f616619"
 }
 ],
+"PRC 21080.68": [
+{
+"effective": "2027-01-01",
+"hash": "f8ff894895993216",
+"version": "id_284bcece-e44c-11f1-99d4-d3d7f8f1f6b9"
+}
+],
 "PRC 21080.69": [
 {
 "effective": "2025-06-30",
@@ -9362,6 +9574,13 @@
 "version": "id_83fa3814-a87c-11f0-b3c2-a99c1f616619"
 }
 ],
+"PRC 21080.76": [
+{
+"effective": "2027-01-01",
+"hash": "2ea20bf596100d04",
+"version": "id_28af2480-e44c-11f1-99d4-d3d7f8f1f6b9"
+}
+],
 "PRC 21080.77": [
 {
 "effective": "2026-09-29",
@@ -9381,6 +9600,13 @@
 "effective": "2026-01-01",
 "hash": "8e20475582f26989",
 "version": "id_e273e66a-ca56-11f0-aea3-3b460998bfb4"
+}
+],
+"PRC 21080.82": [
+{
+"effective": "2027-01-01",
+"hash": "ddffbeb299a4caf4",
+"version": "id_29136492-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21080.9": [
@@ -9409,6 +9635,13 @@
 "effective": "2024-01-01",
 "hash": "5cb58e4958c8e48f",
 "version": "id_c034fb8e-7f46-11ee-af93-9b7a567ae902"
+}
+],
+"PRC 21081.4": [
+{
+"effective": "2027-01-01",
+"hash": "d3ae73185fae6a07",
+"version": "id_297840e4-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21081.5": [
@@ -9567,9 +9800,9 @@
 ],
 "PRC 21084": [
 {
-"effective": "2014-01-01",
-"hash": "5aa570fc19ee715b",
-"version": "id_7d36e477-6b72-11e3-88dc-b6a8a3b7d59f"
+"effective": "2027-01-01",
+"hash": "8c9c8ad2bd619fea",
+"version": "id_37bb5ff2-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21084.1": [
@@ -10384,6 +10617,13 @@
 "version": "id_e65629ae-ca56-11f0-aea3-3b460998bfb4"
 }
 ],
+"PRC 21168.6.5": [
+{
+"effective": "2027-01-01",
+"hash": "675b7b071e34f9db",
+"version": "id_29df4016-e44c-11f1-99d4-d3d7f8f1f6b9"
+}
+],
 "PRC 21168.6.6": [
 {
 "effective": "2025-01-01",
@@ -10456,9 +10696,9 @@
 ],
 "PRC 21180": [
 {
-"effective": "2025-06-30",
-"hash": "98e998de85e0306d",
-"version": "id_4ac6f62e-5b5b-11f0-889e-29cb15d54716"
+"effective": "2027-01-01",
+"hash": "3ba91d6127ebe07c",
+"version": "id_37d4b454-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21181": [
@@ -10491,9 +10731,9 @@
 ],
 "PRC 21183.6": [
 {
-"effective": "2021-05-20",
-"hash": "e5897cabaed0308b",
-"version": "id_cededcce-ba3f-11eb-8d5f-272283947b31"
+"effective": "2027-01-01",
+"hash": "e35d166e1b240ed9",
+"version": "id_37ee7de6-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21184": [
@@ -10687,23 +10927,23 @@
 ],
 "PRC 21189.81": [
 {
-"effective": "2025-01-01",
-"hash": "23c1728e4a917d83",
-"version": "id_76ee92e0-a83e-11ef-a579-af09e4d01935"
+"effective": "2027-01-01",
+"hash": "a6840fa492f63f65",
+"version": "id_3807d248-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21189.81.1": [
 {
-"effective": "2025-01-01",
-"hash": "a5f2c7ff95022a01",
-"version": "id_3bf81efc-a83e-11ef-a579-af09e4d01935"
+"effective": "2027-01-01",
+"hash": "6c997f3acf2ca0e8",
+"version": "id_382126aa-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21189.82": [
 {
-"effective": "2023-07-10",
-"hash": "1dad38e338586748",
-"version": "id_7611d63f-2198-11ee-9817-910718e6f9c7"
+"effective": "2027-01-01",
+"hash": "b2f411a31e404037",
+"version": "id_3839428c-e44c-11f1-99d4-d3d7f8f1f6b9"
 }
 ],
 "PRC 21189.83": [
