@@ -12,7 +12,10 @@ snapshot uses), and writes:
                                          latest version every tracked section's new text (paragraphs). A bill whose
                                          latest version no longer touches a tracked section stays listed, with no
                                          sections and "amended_out": the sections it used to touch and the version
-                                         that removed them, so its status keeps updating
+                                         that removed them, so its status keeps updating. A bill that changes no
+                                         tracked section but names a tracked law (config.json "mention_names") or
+                                         cites a tracked section, such as an intent ("spot") bill, is kept with
+                                         "mentions": {names, sections}
   bills/changes/<date>.json, latest.json bills new to the list or changed since the previous run
   bills/last-run.json                    written every run
 
@@ -129,6 +132,8 @@ def bill_sections(xml, codes, cfg_codes):
         am = re.search(r"<(?:\w+:)?ActionLine\b[^>]*>(.*?)</(?:\w+:)?ActionLine>", body, re.S)
         if not am: continue
         action = strip_tags(am.group(1))
+        # only an operative action line changes the Code; uncodified text (intent, findings) that cites a section does not
+        if not re.search(r"\b(?:is|are) (?:hereby )?(?:amended|added|repealed)|\bamended(?:,| and) (?:renumbered|repealed)|\badded to\b", action): continue
         named = [(c, s) for c, s in sections_named(action, codes) if in_ranges(s, cfg_codes[c])]
         if not named: continue
         verb = "repealed" if re.search(r"\bis repealed\b|\bare repealed\b", action) and "added" not in action else \
@@ -147,6 +152,46 @@ def bill_sections(xml, codes, cfg_codes):
             x = {"code": c, "sec": s, "action": action, "verb": verb, "paras": paras}
             if not paras and verb != "repealed": x["note"] = "section text not found in this bill section"
             out.append(x)
+    return out
+
+
+CITE = re.compile(r"\bSections? ((?:\d+(?:\.\d+)*(?:,? (?:and|or|to) |, )?)+) of(?: the)? (Government|Health and Safety|Public Resources) Code", re.I)
+BILLREF = re.compile(r"\b(Senate|Assembly) Bill(?: No\.)? (\d+)\s*\((?:Chapter \d+,? (?:of the )?Statutes of )?(\d{4})\)", re.I)
+CITE_CODE = {"government": "GOV", "health and safety": "HSC", "public resources": "PRC"}
+
+
+def mentions(xml, cfg, skip=()):
+    """Tracked laws named, and tracked sections cited, anywhere in a version's text (title, digest, bill sections) without
+    the bill amending, adding or repealing them: an intent ("spot") bill, or a bill that relies on a tracked law.
+    {"names": [{"name", "law"}], "sections": [{"code", "sec"}], "bills": [{"bill", "year"}]} or None. Names come from
+    config.json "mention_names", enacted bills from "mention_bills"."""
+    text = strip_tags(xml)
+    low = text.lower()
+    names, seen = [], set()
+    for name, law in (cfg.get("mention_names") or {}).items():
+        if name.startswith("_"): continue
+        if re.search(r"\b" + re.escape(name.lower()) + r"s?\b", low) and name not in seen:
+            seen.add(name); names.append({"name": name, "law": law or ""})
+    secs, got = [], set(skip)
+    for m in CITE.finditer(text):
+        code = CITE_CODE[m.group(2).lower()]
+        if code not in cfg["codes"]: continue
+        for s in re.findall(r"\d+(?:\.\d+)*", m.group(1)):
+            if (code, s) not in got and in_ranges(s, cfg["codes"][code]):
+                got.add((code, s)); secs.append({"code": code, "sec": s})
+    # enacted bills cited by number and year, e.g. "Senate Bill 9 (2021)"; config.json "mention_bills" lists the
+    # navigator's enacted bills, and citing one of them is enough to keep the bill
+    known = set(cfg.get("mention_bills") or [])
+    bills, hit = [], False
+    for m in BILLREF.finditer(text):
+        b = ("SB " if m.group(1).lower() == "senate" else "AB ") + m.group(2)
+        ref = {"bill": b, "year": m.group(3)}
+        if ref in bills: continue
+        bills.append(ref)
+        if any(f"{b} ({int(m.group(3)) + d})" in known for d in (0, -1, 1)): hit = True
+    if not (names or secs or hit): return None
+    out = {"names": names, "sections": secs}
+    if bills: out["bills"] = bills
     return out
 
 
@@ -212,10 +257,11 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
         xmlref[x["id"]] = ref
         xml = lob_text(ref)
         secs = bill_sections(xml, set(codes), codes) if xml else []
-        if secs:
+        men = mentions(xml, cfg) if xml and not secs else None   # only for bills that change no tracked section
+        if secs or men:
             hits.setdefault(bid, {})[x["id"]] = {"sections": secs, "title": strip_tags((re.search(r"<(?:\w+:)?Title\b[^>]*>(.*?)</(?:\w+:)?Title>", xml, re.S) or [None, ""])[1]),
                                                  "digest": xml_paras((re.search(r"<(?:\w+:)?DigestText\b[^>]*>(.*?)</(?:\w+:)?DigestText>", xml, re.S) or [None, ""])[1]),
-                                                 "all": all_sections(xml)}
+                                                 "all": all_sections(xml), "mentions": men}
         versions.setdefault(bid, []).append(x)
     log(f"versions read for {len(versions)} bills; {len(hits)} touch tracked sections")
     bills = {}
@@ -266,7 +312,10 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
             last_hit = max((i for i, v in enumerate(vs) if v["id"] in hits[bid]), default=None)
             if last_hit is None: continue
             gone = vs[last_hit + 1] if last_hit + 1 < len(vs) else lv
-            out_of_range = {"sections": [{k: s[k] for k in ("code", "sec", "verb")} for s in hits[bid][vs[last_hit]["id"]]["sections"]],
+            was = hits[bid][vs[last_hit]["id"]]
+            out_of_range = {"sections": [{k: s[k] for k in ("code", "sec", "verb")} for s in was["sections"]] +
+                                        [{"code": s["code"], "sec": s["sec"], "verb": "mentioned"} for s in (was.get("mentions") or {}).get("sections", [])],
+                            "names": [n["name"] for n in (was.get("mentions") or {}).get("names", [])],
                             "last_version_touching": {k: vs[last_hit][k] for k in ("id", "num", "date", "action")},
                             "version": {k: gone[k] for k in ("id", "num", "date", "action")}, "date": gone["date"]}
             xml = lob_text(xmlref.get(lv["id"], ""))
@@ -284,7 +333,8 @@ def build(zpath, cfg, out, inspect=False, load_zip=None):
                "votes": sorted(votes.get(bid, []), key=lambda v: (v["date"], v["seq"])),
                "versions": [{k: v[k] for k in ("id", "num", "date", "action")} for v in vs], "digest": h["digest"], "sections": h["sections"], "bill_sections": h["all"]}
         if out_of_range: rec["amended_out"] = out_of_range
-        rec["hash"] = sha(json.dumps({k: rec[k] for k in ("status", "chapter", "latest_version", "history", "sections", "votes", "amended_out") if k in rec}, sort_keys=True))
+        if h.get("mentions"): rec["mentions"] = h["mentions"]
+        rec["hash"] = sha(json.dumps({k: rec[k] for k in ("status", "chapter", "latest_version", "history", "sections", "votes", "amended_out", "mentions") if k in rec}, sort_keys=True))
         recs[f"{session} {num}"] = rec
     write(out, recs)
     return recs
@@ -307,6 +357,9 @@ def write(out, recs):
         index[key] = {"status": r["status"], "chapter": r["chapter"], "last_action": last["action"], "last_action_date": last["date"],
                       "sections": sorted({f'{s["code"]} {s["sec"]}' for s in r["sections"]}), "authors": [a["name"] for a in r["authors"] if a["primary"]] or [a["name"] for a in r["authors"]][:1],
                       "title": r["title"], "hash": r["hash"]}
+        if r.get("mentions"):
+            index[key]["mentions"] = [n["name"] for n in r["mentions"]["names"]] + [f'{s["code"]} {s["sec"]}' for s in r["mentions"]["sections"]] + \
+                                     [f'{b["bill"]} ({b["year"]})' for b in r["mentions"].get("bills", [])]
         if r.get("amended_out"):
             index[key]["amended_out"] = {"date": r["amended_out"]["date"], "sections": sorted({f'{s["code"]} {s["sec"]}' for s in r["amended_out"]["sections"]})}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")

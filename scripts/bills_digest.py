@@ -32,7 +32,13 @@ def secs(r):
         k = (s["code"], s["sec"])
         if k in seen: continue
         seen.add(k); out.append(f'{CODE.get(s["code"], s["code"])} {s["sec"]}')
-    return ", ".join(out[:6]) + (f" +{len(out) - 6}" if len(out) > 6 else "")
+    txt = ", ".join(out[:6]) + (f" +{len(out) - 6}" if len(out) > 6 else "")
+    men = r.get("mentions")
+    if men and not r.get("sections"):   # changes no tracked section yet (e.g. an intent bill)
+        cited = ", ".join(f'{CODE.get(s["code"], s["code"])} {s["sec"]}' for s in men.get("sections", [])[:6])
+        refs = ", ".join(f'{b["bill"]} ({b["year"]})' for b in men.get("bills", []))
+        return "Mentions only: " + "; ".join(filter(None, [", ".join(n["name"] for n in men.get("names", [])), cited, refs]))
+    return txt
 
 
 def head(key, r):
@@ -75,7 +81,7 @@ def build(bills, old_index):
     lines = [f"## Bill changes · {dt.date.fromisoformat(ch['date']).strftime('%B %-d, %Y')}", ""]
     src = run.get("last_modified", "")
     lines += [f"From the Legislature's daily data{(' published ' + src[5:16]) if src else ''}. "
-              f"Bills that would amend, add or repeal a tracked section of the Gov., Health & Saf. or Pub. Resources Code. "
+              f"Bills that would amend, add or repeal a tracked section of the Gov., Health & Saf. or Pub. Resources Code, or that name a tracked law. "
               f"The [tracker]({TRACKER}) updates by about 7:30 a.m. Pacific.", ""]
 
     def group(title, items, render):
