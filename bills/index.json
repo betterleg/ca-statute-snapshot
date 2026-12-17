@@ -3828,6 +3828,55 @@
   "status": "Chaptered",
   "title": "An act to amend Section 9102 of the Commercial Code, and to amend Section 18007 of, and to add Sections 18025.7 and 18025.8 to, the Health and Safety Code, relating to manufactured housing."
  },
+ "20272028 AB12": {
+  "authors": [
+   "Elward"
+  ],
+  "chapter": null,
+  "hash": "8c593ee538f8b41a",
+  "last_action": "From printer. May be heard in committee January 7.",
+  "last_action_date": "2026-12-08",
+  "mentions": [
+   "Planning and Zoning Law"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act relating to land use."
+ },
+ "20272028 AB19": {
+  "authors": [
+   "Ramos"
+  ],
+  "chapter": null,
+  "hash": "87bf5dc7dd659a06",
+  "last_action": "From printer. May be heard in committee January 7.",
+  "last_action_date": "2026-12-08",
+  "mentions": [
+   "GOV 65352.4"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act to amend, repeal, and add Section 7930.205 of the Government Code, and to add Chapter 1.79 (commencing with Section 5097.1000) to Division 5 of the Public Resources Code, relating to California Indians."
+ },
+ "20272028 AB3": {
+  "authors": [
+   "Lee"
+  ],
+  "chapter": null,
+  "hash": "0d0d3e73d7f578d3",
+  "last_action": "From printer. May be heard in committee January 7.",
+  "last_action_date": "2026-12-08",
+  "mentions": [
+   "regional housing need",
+   "HSC 50093",
+   "HSC 50106",
+   "HSC 50079.5",
+   "HSC 50105"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act to add Title 6.91 (commencing with Section 64900) to the Government Code, relating to housing."
+ },
  "20272028 AB42": {
   "authors": [
    "Schiavo"
@@ -3841,5 +3890,56 @@
   ],
   "status": "Pending Referral",
   "title": "An act to amend Section 66323 of the Government Code, relating to land use."
+ },
+ "20272028 AB50": {
+  "authors": [
+   "Pellerin"
+  ],
+  "chapter": null,
+  "hash": "d7a01c72727e8c0b",
+  "last_action": "From printer. May be heard in committee January 7.",
+  "last_action_date": "2026-12-08",
+  "mentions": [
+   "Housing Accountability Act",
+   "Planning and Zoning Law"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act relating to housing."
+ },
+ "20272028 AB6": {
+  "authors": [
+   "Zbur"
+  ],
+  "chapter": null,
+  "hash": "e98bebbb0bb73705",
+  "last_action": "From printer. May be heard in committee January 7.",
+  "last_action_date": "2026-12-08",
+  "mentions": [
+   "supportive housing"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act to amend Section 50408 of, and to add Chapter 2.7 (commencing with Section 50489) to Part 2 of Division 31 of, the Health and Safety Code, relating to housing."
+ },
+ "20272028 AB69": {
+  "authors": [
+   "DeMaio"
+  ],
+  "chapter": null,
+  "hash": "98afc2e27f58613c",
+  "last_action": "From printer. May be heard in committee January 9.",
+  "last_action_date": "2026-12-10",
+  "mentions": [
+   "California Environmental Quality Act",
+   "Planning and Zoning Law",
+   "SB 9 (2021)",
+   "SB 10 (2021)",
+   "SB 79 (2025)",
+   "SB 958 (2026)"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act relating to land use."
  }
 }

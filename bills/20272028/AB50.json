@@ -1,0 +1,75 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Pellerin",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB50",
+ "bill_id": "202720280AB50",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. It is the intent of the Legislature to amend the Housing Accountability Act.",
+   "paras": []
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law, the Housing Accountability Act, which is part of the Planning and Zoning Law, prohibits, among other things, a local agency from disapproving a housing development project or emergency shelter, or condition approval in a manner that renders the housing or emergency shelter infeasible, as specified, for a housing development project for very low, low-, or moderate-income households, or an emergency shelter, unless the local agency makes specified written findings supported by a preponderance of the evidence in the record.",
+  "This bill would state the intent of the Legislature to amend the Housing Accountability Act."
+ ],
+ "hash": "d7a01c72727e8c0b",
+ "history": [
+  {
+   "action": "Read first time. To print.",
+   "chamber": "A",
+   "date": "2026-12-07"
+  },
+  {
+   "action": "From printer. May be heard in committee January 7.",
+   "chamber": "A",
+   "date": "2026-12-08"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-07",
+  "id": "20270AB5099INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "mentions": {
+  "names": [
+   {
+    "law": "haa",
+    "name": "Housing Accountability Act"
+   },
+   {
+    "law": "",
+    "name": "Planning and Zoning Law"
+   }
+  ],
+  "sections": []
+ },
+ "sections": [],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "Housing Accountability Act.",
+ "title": "An act relating to housing.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-07",
+   "id": "20270AB5099INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}

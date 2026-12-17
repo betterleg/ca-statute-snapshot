@@ -1,0 +1,71 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Elward",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB12",
+ "bill_id": "202720280AB12",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. It is the intent of the Legislature to subsequently amend this bill to include provisions that would establish a statewide moratorium on new data center projects and on the approval, issuance, or processing of permits for those projects within California.",
+   "paras": []
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law, the Planning and Zoning Law, requires each city, county, and city and county to prepare and adopt a general plan that contains certain mandatory elements. Existing law provides for the adoption and administration of zoning laws, ordinances, rules, and regulations by cities and counties and for the implementation of a city’s or county’s general plan, including by authorizing cities and counties to adopt regulations governing the location and use of land and buildings.",
+  "This bill would state the intent of the Legislature to subsequently amend this bill to include provisions that would establish a statewide moratorium on new data center projects and on the approval, issuance, or processing of permits for those projects within California."
+ ],
+ "hash": "8c593ee538f8b41a",
+ "history": [
+  {
+   "action": "Read first time. To print.",
+   "chamber": "A",
+   "date": "2026-12-07"
+  },
+  {
+   "action": "From printer. May be heard in committee January 7.",
+   "chamber": "A",
+   "date": "2026-12-08"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-07",
+  "id": "20270AB1299INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "mentions": {
+  "names": [
+   {
+    "law": "",
+    "name": "Planning and Zoning Law"
+   }
+  ],
+  "sections": []
+ },
+ "sections": [],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "Data centers: moratorium.",
+ "title": "An act relating to land use.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-07",
+   "id": "20270AB1299INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}

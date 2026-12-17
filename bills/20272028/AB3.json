@@ -1,0 +1,119 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Lee",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB3",
+ "bill_id": "202720280AB3",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. The Legislature finds and declares all of the following: (a) The housing crisis has reached unprecedented and unacceptable proportions in the State of California, where more than two in five households spend greater than 30 percent of their income on housing and more than one in five households spend greater than 50 percent of their income on housing. (b) The United States Department of Housing and Urban Development defines cost-burdened families as those who pay more than 30 percent of their income for housing and may have difficulty affording necessities such as food, clothing, transportation, and medical care. Severe rent burden is defined as paying more than 50 percent of one’s income on rent. (c) Housing burden creates severe financial, physical, and emotional impacts on households. (d) The affordable housing crisis has imposed a significant toll on the California economy, as overpriced rents depress the California gross domestic product by approximately 2 percent and more than 600,000 people leave the state annually in search of lower rent. (e) Current efforts, while laudable, have proven insufficient in resolving the state’s affordable housing crisis, since 97 percent of cities and counties have been unable to meet the regional housing needs assessment targets for very low income, low-income, and moderate-income housing. (f) With such a great failure to meet the housing needs of California residents, the state has a duty to act and help localities fill the gap by financing publicly owned, affordable housing built sustainably, based on the widely successful Vienna and Singapore models and many other successful models of mixed-income rental and ownership housing. (g) It is the intent of the Legislature to establish the California Housing Authority, an independent public entity, to offer the necessary social housing to help eliminate the gaps between housing production and acquisition and regional housing needs assessment targets in all jurisdictions throughout the state. The authority shall be responsible for developing, owning, and maintaining social housing in California. Social housing is publicly owned, mixed-income housing, removed from market forces and speculation, and built with the express aim of housing people equitably and affordably. Under public control and oversight, social housing is sustainable and remains affordable in perpetuity. (h) It is the intent of the Legislature in enacting this legislation to set an ambitious goal for creating social housing, through both new production and preservation of existing units, and to establish the means for achieving that goal. (i) It is further the intent of the Legislature for the California Housing Authority to ensure that no Californian pays more than 30 percent of their income on housing by the year 2050.",
+   "paras": []
+  },
+  {
+   "action": "SEC. 2. Title 6.91 (commencing with Section 64900) is added to the Government Code, to read:",
+   "paras": [
+    "§64900. This title shall be known, and may be cited, as the Social Housing Act.",
+    "§64901. Unless the context demands otherwise, the definitions provided by this chapter shall apply to this title.",
+    "§64902. “Above moderate income” means income for households that exceeds the moderate-income level, as described in Section 50093 of the Health and Safety Code.",
+    "§64903. “Area median income” means area median income as published by the Department of Housing and Community Development pursuant to Section 50093 of the Health and Safety Code.",
+    "§64904. “Authority” or “CHA” means the California Housing Authority, an independent state body established by this title for the purpose of developing social housing for all California residents.",
+    "§64905. “Board” means the California Housing Authority Board.",
+    "§64906. “Cost rent” means a system in which the rent of a dwelling is calculated on the cost of providing for and maintaining the dwelling, only allowing for limited or no proceeds.",
+    "§64907. “Extremely low income” means income that does not exceed the qualifying limits for extremely low income households, as described in Section 50106 of the Health and Safety Code.",
+    "§64908. “Limited equity arrangement” means an ownership model in which residents are extended a long-term lease of a unit, take out a subsidized leasehold mortgage on the property from the authority, make monthly mortgage payments, and commit to resell at a price determined by a formula designed to balance ongoing affordability and resident wealth generation.",
+    "§64909. “Low income” means income for households that does not exceed the qualifying limits for lower income households, as described in Section 50079.5 of the Health and Safety Code.",
+    "§64910. “Moderate income” means income for households of low or moderate income whose income exceeds the income limit for lower income households, as described in Section 50093 of the Health and Safety Code.",
+    "§64911. “Multifamily property” means a collection of units featuring extremely low income, very low income, low-income, moderate-income, and above moderate-income units. A multifamily property may be a single building, multiple buildings on the same or adjacent parcels, or multiple buildings across several blocks within a single jurisdiction, or as may be defined by the authority.",
+    "§64912. “Regional housing needs assessment” or “RHNA” means a representation of housing needs for all income levels in a jurisdiction pursuant to Article 10.6 (commencing with Section 65580) of Chapter 3 of Division 1 of Title 7.",
+    "§64913. “Rent and mortgage cross-subsidization” means a system in which the below-cost rents and leasehold mortgages of certain units are balanced by above-cost payments on other units within the same multiunit property so as to ensure the property’s overall revenue meets development and operational costs.",
+    "§64914. “Revenue neutrality” means a system in which all monetary expenditures that result from the development and operation of social housing owned by the authority are returned to the authority through rents, payments on leasehold mortgages, or other subsidies, to further the maintenance and development of more social housing units.",
+    "§64915. “Social housing” means housing with the following characteristics:",
+    "(a) (1) The housing units are owned by a government entity such as the California Housing Authority, a public entity, or a local housing authority.",
+    "(2) For the purposes of this title, all social housing developed or authorized by the authority shall be owned by the authority.",
+    "(b) If a housing unit is in a social housing development, the development contains housing units that accommodate a mix of household income ranges, including extremely low income, very low income, low income, moderate income, and above moderate income.",
+    "(c) Residents of housing units are afforded, at a minimum, all protections granted to tenants with tenancies in private property under Section 1946.2 of the Civil Code, including protection against termination without just cause or for any discriminatory, retaliatory, or other arbitrary reason, and shall be afforded due process prior to being subject to eviction procedures, in addition to other protections provided by this title.",
+    "(d) The housing units shall be protected for the duration of their useful life from being sold or transferred to a private for-profit entity to prevent the privatization of social housing.",
+    "(e) Residents of the housing units have the right to participate directly and meaningfully in decisionmaking affecting the operation and management of their housing units.",
+    "§64916. “Very low income” means income that does not exceed the qualifying limits for very low income households, as described in Section 50105 of the Health and Safety Code.",
+    "§64917. “Underutilized parcel” means a parcel of property upon which is built a structure that contains fewer units than the maximum number of units permissible under local zoning regulations.",
+    "§64920. (a) The California Housing Authority is hereby created. The authority shall be governed by the California Housing Authority Board.",
+    "(b) The core mission of the authority shall be to ensure that social housing developments that are produced and acquired align with the goals of eliminating the gap between housing production and regional housing needs assessment targets, and preserving affordable housing."
+   ]
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law creates a housing authority in each county or city, which functions upon the adoption of a specified resolution by the relevant governing body. Existing law authorizes these housing authorities, within their jurisdictions, to construct, reconstruct, improve, alter, or repair all or part of any housing project. Existing law establishes various programs that provide housing assistance.",
+  "This bill would enact the Social Housing Act and would create the California Housing Authority as an independent state body, the mission of which would be to ensure that social housing developments that are produced and acquired align with the goals of eliminating the gap between housing production and regional housing needs assessment targets and preserving affordable housing. The bill would prescribe a definition of social housing that would describe, in addition to housing owned by the authority, housing owned by other entities, as specified, provided that all social housing developed or authorized by the authority would be owned by the authority."
+ ],
+ "hash": "0d0d3e73d7f578d3",
+ "history": [
+  {
+   "action": "Read first time. To print.",
+   "chamber": "A",
+   "date": "2026-12-07"
+  },
+  {
+   "action": "From printer. May be heard in committee January 7.",
+   "chamber": "A",
+   "date": "2026-12-08"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-07",
+  "id": "20270AB399INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "mentions": {
+  "names": [
+   {
+    "law": "housing-element",
+    "name": "regional housing need"
+   }
+  ],
+  "sections": [
+   {
+    "code": "HSC",
+    "sec": "50093"
+   },
+   {
+    "code": "HSC",
+    "sec": "50106"
+   },
+   {
+    "code": "HSC",
+    "sec": "50079.5"
+   },
+   {
+    "code": "HSC",
+    "sec": "50105"
+   }
+  ]
+ },
+ "sections": [],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "The Social Housing Act.",
+ "title": "An act to add Title 6.91 (commencing with Section 64900) to the Government Code, relating to housing.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-07",
+   "id": "20270AB399INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}

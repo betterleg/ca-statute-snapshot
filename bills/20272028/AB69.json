@@ -1,0 +1,94 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "DeMaio",
+   "party": "R",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB69",
+ "bill_id": "202720280AB69",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. It is the intent of the Legislature to enact legislation that would repeal Senate Bill 9 (2021), Senate Bill 10 (2021), Senate Bill 79 (2025), and Senate Bill 958 (2026), restoring local authority over housing and land-use decisions by prohibiting the Legislature or a state agency from overriding or reversing land-use decisions made by city councils and county governments, giving local communities back control over development, zoning, and neighborhood planning.",
+   "paras": []
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law, the Planning and Zoning Law, requires a local agency to consider ministerially certain proposed housing developments and parcel maps meeting specified requirements, as provided. That law also authorizes a local government to adopt an ordinance to zone any parcel for up to 10 units of residential density per parcel, under specified circumstances, and makes a housing development project within a specified distance of a transit-oriented development (TOD) stop, as defined, an allowed use as a transit-oriented housing development, as specified.",
+  "Existing law, the California Environmental Quality Act (CEQA), requires a lead agency, as defined, to prepare, or cause to be prepared, and certify completion of an environmental impact report on a project that it proposes to carry out or approve that may have a significant effect on the environment or to adopt a negative declaration if it finds that the project will not have that effect. Existing law, for purposes of CEQA, prohibits the environmental impacts that are associated with increased building height alone from being considered significant impacts on the environment if a project meets specified conditions, as provided.",
+  "This bill would express the intent of the Legislature to enact legislation that would repeal the above-described provisions, restoring local authority over housing and land-use decisions, as provided."
+ ],
+ "hash": "98afc2e27f58613c",
+ "history": [
+  {
+   "action": "Introduced. To print.",
+   "chamber": "A",
+   "date": "2026-12-09"
+  },
+  {
+   "action": "From printer. May be heard in committee January 9.",
+   "chamber": "A",
+   "date": "2026-12-10"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-09",
+  "id": "20270AB6999INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "mentions": {
+  "bills": [
+   {
+    "bill": "SB 9",
+    "year": "2021"
+   },
+   {
+    "bill": "SB 10",
+    "year": "2021"
+   },
+   {
+    "bill": "SB 79",
+    "year": "2025"
+   },
+   {
+    "bill": "SB 958",
+    "year": "2026"
+   }
+  ],
+  "names": [
+   {
+    "law": "ceqa-general",
+    "name": "California Environmental Quality Act"
+   },
+   {
+    "law": "",
+    "name": "Planning and Zoning Law"
+   }
+  ],
+  "sections": []
+ },
+ "sections": [],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "Housing developments: discretionary approval.",
+ "title": "An act relating to land use.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-09",
+   "id": "20270AB6999INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}
