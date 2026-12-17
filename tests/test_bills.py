@@ -79,7 +79,17 @@ def make_zip(path, variant):
 def run(zp):
     subprocess.run([sys.executable, str(ROOT / "scripts" / "pubinfo_bills.py"), "--config", str(ROOT / "config.json"), "--out", str(OUT), "--source-zip", str(zp)], check=True)
 
+def speed_check():
+    """The citation pattern must stay fast on long runs of digits (an earlier version took minutes on one bill)."""
+    import time
+    sys.path.insert(0, str(ROOT / "scripts")); import pubinfo_bills
+    cfg = json.loads((ROOT / "config.json").read_text())
+    t = time.time()
+    pubinfo_bills.mentions("<p>Section " + "7" * 60 + " of the Civil Code. Sections " + ", ".join(str(65000 + i) for i in range(300)) + " of the Government Code.</p>" * 50, cfg)
+    assert time.time() - t < 2, f"mentions() took {time.time() - t:.1f} s"
+
 def main():
+    speed_check()
     shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir(parents=True)
     z1, z2 = OUT / "daily1.zip", OUT / "daily2.zip"
     make_zip(z1, 1); make_zip(z2, 2)

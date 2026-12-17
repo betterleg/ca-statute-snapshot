@@ -155,7 +155,8 @@ def bill_sections(xml, codes, cfg_codes):
     return out
 
 
-CITE = re.compile(r"\bSections? ((?:\d+(?:\.\d+)*(?:,? (?:and|or|to) |, )?)+) of(?: the)? (Government|Health and Safety|Public Resources) Code", re.I)
+# numbers joined by a required separator, so the pattern cannot backtrack exponentially on long runs of numbers
+CITE = re.compile(r"\bSections? (\d+(?:\.\d+)*(?:(?:,? (?:and|or|to) |, )\d+(?:\.\d+)*)*) of(?: the)? (Government|Health and Safety|Public Resources) Code", re.I)
 BILLREF = re.compile(r"\b(Senate|Assembly) Bill(?: No\.)? (\d+)\s*\((?:Chapter \d+,? (?:of the )?Statutes of )?(\d{4})\)", re.I)
 CITE_CODE = {"government": "GOV", "health and safety": "HSC", "public resources": "PRC"}
 
