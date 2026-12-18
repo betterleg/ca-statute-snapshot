@@ -1,0 +1,137 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "SENATE",
+   "name": "Padilla",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "SB43",
+ "bill_id": "202720280SB43",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. Section 21084 of the Public Resources Code is amended to read:",
+   "paras": [
+    "§21084. (a) The guidelines prepared and adopted pursuant to Section 21083 shall include a list of classes of projects that have been determined not to have a significant effect on the environment and that shall be exempt from this division. In adopting the guidelines, the Secretary of the Natural Resources Agency shall make a finding that the listed classes of projects referred to in this section do not have a significant effect on the environment.",
+    "(b) A project’s greenhouse gas emissions shall not, in and of themselves, be deemed to cause an exemption adopted pursuant to subdivision (a) to be inapplicable if the project complies with all applicable regulations or requirements adopted to implement statewide, regional, or local plans consistent with Section 15183.5 of Title 14 of the California Code of Regulations.",
+    "(c) A project that may result in damage to scenic resources, including, but not limited to, trees, historic buildings, rock outcroppings, or similar resources, within a highway designated as an official state scenic highway, pursuant to Article 2.5 (commencing with Section 260) of Chapter 2 of Division 1 of the Streets and Highways Code, shall not be exempted from this division pursuant to subdivision (a). This subdivision does not apply to improvements as mitigation for a project for which a negative declaration has been approved or an environmental impact report has been certified.",
+    "(d) A project located on a site that is included on any list compiled pursuant to Section 65962.5 of the Government Code shall not be exempted from this division pursuant to subdivision (a).",
+    "(e) A project that may cause a substantial adverse change in the significance of a historical resource, as specified in Section 21084.1, shall not be exempted from this division pursuant to subdivision (a).",
+    "(f) (1) A project proposed to be carried out or approved by a public agency in furtherance of the development and operation of a data center shall not be exempted from this division pursuant to subdivision (a).",
+    "(2) For purposes of this subdivision, “data center” does not include any of the following:",
+    "(A) A publicly funded research facility.",
+    "(B) A state or local public safety facility, as determined by the Public Utilities Commission.",
+    "(C) A facility identified by the Public Utilities Commission as necessary for the operation of local emergency telephone systems consistent with Articles 6 (commencing with Section 53100) to 13 (commencing with Section 53170), inclusive, of Chapter 1 of, and Chapter 1.5 (commencing with Section 53175) of, Part 1 of Division 2 of Title 5 of the Government Code.",
+    "(D) A publicly owned facility.",
+    "(E) Other utility facilities, including, but not limited to, an asset of a facilities-based telecommunications service provider.",
+    "(F) A research facility operated by an independent institution of higher education, as defined by Section 66010 of the Education Code."
+   ]
+  },
+  {
+   "action": "SEC. 2. Section 945 of the Public Utilities Code is amended to read:",
+   "paras": [
+    "§945. (a) This article shall be known, and may be cited, as the California Technology Innovation and Ratepayer Protection Act.",
+    "(b) This article only governs how California and its political subdivisions use their own resources.",
+    "(c) This article does not regulate, restrict, or impede any federal agency, officer, or employee, and does not purport to prevent or condition any action the federal government is authorized by federal law to take regarding federal property."
+   ]
+  },
+  {
+   "action": "SEC. 3. Section 945.5 of the Public Utilities Code is amended to read:",
+   "paras": [
+    "§945.5. (a) As part of a new or existing proceeding the commission shall require each electrical corporation to file a generation service tariff that does at least all of the following:",
+    "(1) Ensures the procurement of generation resources that support an electrical corporation’s ability to meet procurement requirements set forth by the commission, the clean energy targets set forth in Sections 399.15 and 454.52, and other state clean energy policies.",
+    "(2) Ensures that participating customers provide equitable contributions to reliability and other programs funded through charges generally collected through the generation component of a customer’s bill.",
+    "(3) Establishes a mechanism approved by the commission to ensure that a participating customer pays for those incremental generation cost increases resulting from the participating customer’s load to prevent nonparticipating customers of the electrical corporation from incurring stranded generation costs due to incremental procurement for participating customers. The minimum duration of the payment mechanism established pursuant to this section shall be at least 10 years and shall include all of the following:",
+    "(A) Fees for participating customers that do not complete interconnection and early termination fees sufficient to ensure that other ratepayers are held harmless for costs incurred to serve the participating customer.",
+    "(B) A requirement for a participating customer to provide upfront collateral or prepayment for incremental generation cost increases resulting from the participating customer’s load.",
+    "(C) A cost recovery mechanism that ensures a participating customer pays a minimum amount or percentage, based on the participating customer’s projected load indicated in its interconnection application. This cost recovery mechanism shall be sufficient to ensure that other ratepayers are held harmless for costs incurred to serve the participating customer if the participating customer consumes less than its anticipated load.",
+    "(D) Authorization for a participating customer to reduce the generation funding requirements pursuant to this paragraph by installing zero-emissions resources behind its meter, as determined by the commission. Any reductions to incremental generation funding requirements shall be relative to the amount of zero-emissions resources installed behind the customers’ meter.",
+    "(E) A requirement that any resource procurement to serve the participating customer shall be consistent with paragraph (1) of this subdivision.",
+    "(4) Requires the participating customer to report to the electrical corporation the expected investments in onsite generation throughout the duration of service.",
+    "(5) Ensures that a participating customer does not receive compensation for onsite generation in a manner that would result in cost shifts to other retail electricity consumers.",
+    "(b) A tariff adopted by the commission pursuant to this section shall be consistent with Section 945.2.",
+    "(c) In adopting a generation tariff pursuant to this section, the commission shall set a minimum peak electricity demand threshold at which the generation tariff shall apply to any participating customer at or above that threshold. The commission shall not set a minimum peak electricity demand threshold that exceeds 25 megawatts.",
+    "(d) A generation tariff adopted pursuant to this section shall not apply to the following types of facilities that otherwise meet the definition of a data center pursuant to this article:",
+    "(1) A publicly funded research facility.",
+    "(2) A state or local public safety facility, as determined by the commission.",
+    "(3) A facility identified by the commission as necessary for the operation of local emergency telephone systems consistent with Articles 6 (commencing with Section 53100) to 13 (commencing with Section 53170), inclusive, of Chapter 1 of, and Chapter 1.5 (commencing with Section 53175) of, Part 1 of Division 2 of Title 5 of the Government Code.",
+    "(4) Publicly owned facility.",
+    "(5) A utility facility, including, but not limited to, a facility operated for the purpose of providing telecommunications services to the public by a terrestrial facilities-based telecommunications provider."
+   ]
+  },
+  {
+   "action": "SEC. 4. No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because a local agency or school district has the authority to levy service charges, fees, or assessments sufficient to pay for the program or level of service mandated by this act or because costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.",
+   "paras": []
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "(1) The California Environmental Quality Act (CEQA) requires a lead agency, as defined, to prepare, or cause to be prepared, and certify the completion of, an environmental impact report on a project that it proposes to carry out or approve that may have a significant effect on the environment or to adopt a negative declaration if it finds that the project will not have that effect. CEQA also requires a lead agency to prepare a mitigated negative declaration for a project that may have a significant effect on the environment if revisions in the project would avoid or mitigate that effect and there is no substantial evidence that the project, as revised, would have a significant effect on the environment.",
+  "CEQA requires the Office of Land Use and Climate Innovation to prepare and develop proposed guidelines for the implementation of CEQA by public agencies and requires the Secretary of the Natural Resources Agency to certify and adopt the guidelines. CEQA requires the guidelines to include a list of classes of projects that have been determined not to have a significant effect on the environment and that are exempt from CEQA, commonly known as categorical exemptions. Existing law precludes a project proposed to be carried out or approved by a public agency in furtherance of the development and operation of a data center from being categorically exempted, and lists certain facilities that are not data centers for these purposes, including, among others, a public safety facility and a publicly funded national security facility.",
+  "This bill would revise that list of facilities that are not data centers to include a state or local public safety facility, as determined by the Public Utilities Commission, and a facility identified by the commission as necessary for the operation of local emergency telephone systems consistent with specified provisions of law regarding local emergency telephone systems and financing of public facilities, as provided.",
+  "(2) Existing law vests the commission with regulatory authority over public utilities, including electrical corporations. Existing law authorizes the commission to fix the rates and charges for every public utility and requires that those rates and charges be just and reasonable.",
+  "Existing law, the California Technology Innovation and Ratepayer Protection Act, requires the commission, on or before January 1, 2028, to establish new tariffs or update existing electric rules for the interconnection of participating customer facilities and the provision of retail electric service, transmission, distribution, and generation services to participating customers, as specified. The act prohibits an adopted generation tariff from applying to certain types of facilities that otherwise meet the definition of a data center pursuant to the act, including, among others, a public safety facility, and a publicly funded national security facility, as identified by the commission.",
+  "This bill would revise that prohibition to apply to, among others, a state or local public safety facility, as determined by the commission, and a facility identified by the commission as necessary for the operation of local emergency telephone systems consistent with specified provisions of law regarding local emergency telephone systems and financing of public facilities, as provided.",
+  "(3) Under existing law, a violation of the Public Utilities Act or an order, decision, rule, direction, demand, or requirement of the commission is a crime.",
+  "Because certain of the above provisions would be part of the act and a violation of a commission action implementing the bill’s requirements would be a crime, this bill would impose a state-mandated local program.",
+  "The California Constitution requires the state to reimburse local agencies and school districts for certain costs mandated by the state. Statutory provisions establish procedures for making that reimbursement.",
+  "This bill would provide that no reimbursement is required by this act for specified reasons."
+ ],
+ "hash": "c51935b835e80a66",
+ "history": [
+  {
+   "action": "Introduced. To Com. on RLS. for assignment. To print.",
+   "chamber": "S",
+   "date": "2026-12-17"
+  }
+ ],
+ "house": "Senate",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-17",
+  "id": "20270SB4399INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "sections": [
+  {
+   "action": "Section 21084 of the Public Resources Code is amended to read:",
+   "code": "PRC",
+   "paras": [
+    "(a) The guidelines prepared and adopted pursuant to Section 21083 shall include a list of classes of projects that have been determined not to have a significant effect on the environment and that shall be exempt from this division. In adopting the guidelines, the Secretary of the Natural Resources Agency shall make a finding that the listed classes of projects referred to in this section do not have a significant effect on the environment.",
+    "(b) A project’s greenhouse gas emissions shall not, in and of themselves, be deemed to cause an exemption adopted pursuant to subdivision (a) to be inapplicable if the project complies with all applicable regulations or requirements adopted to implement statewide, regional, or local plans consistent with Section 15183.5 of Title 14 of the California Code of Regulations.",
+    "(c) A project that may result in damage to scenic resources, including, but not limited to, trees, historic buildings, rock outcroppings, or similar resources, within a highway designated as an official state scenic highway, pursuant to Article 2.5 (commencing with Section 260) of Chapter 2 of Division 1 of the Streets and Highways Code, shall not be exempted from this division pursuant to subdivision (a). This subdivision does not apply to improvements as mitigation for a project for which a negative declaration has been approved or an environmental impact report has been certified.",
+    "(d) A project located on a site that is included on any list compiled pursuant to Section 65962.5 of the Government Code shall not be exempted from this division pursuant to subdivision (a).",
+    "(e) A project that may cause a substantial adverse change in the significance of a historical resource, as specified in Section 21084.1, shall not be exempted from this division pursuant to subdivision (a).",
+    "(f) (1) A project proposed to be carried out or approved by a public agency in furtherance of the development and operation of a data center shall not be exempted from this division pursuant to subdivision (a).",
+    "(2) For purposes of this subdivision, “data center” does not include any of the following:",
+    "(A) A publicly funded research facility.",
+    "(B) A state or local public safety facility, as determined by the Public Utilities Commission.",
+    "(C) A facility identified by the Public Utilities Commission as necessary for the operation of local emergency telephone systems consistent with Articles 6 (commencing with Section 53100) to 13 (commencing with Section 53170), inclusive, of Chapter 1 of, and Chapter 1.5 (commencing with Section 53175) of, Part 1 of Division 2 of Title 5 of the Government Code.",
+    "(D) A publicly owned facility.",
+    "(E) Other utility facilities, including, but not limited to, an asset of a facilities-based telecommunications service provider.",
+    "(F) A research facility operated by an independent institution of higher education, as defined by Section 66010 of the Education Code."
+   ],
+   "sec": "21084",
+   "verb": "amended"
+  }
+ ],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "Data Centers: categorical exemptions.",
+ "title": "An act to amend Section 21084 of the Public Resources Code, and to amend Sections 945 and 945.5 of the Public Utilities Code, relating to data centers.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-17",
+   "id": "20270SB4399INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}

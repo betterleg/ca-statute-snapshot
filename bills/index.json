@@ -3858,6 +3858,22 @@
   "status": "Pending Referral",
   "title": "An act to amend, repeal, and add Section 7930.205 of the Government Code, and to add Chapter 1.79 (commencing with Section 5097.1000) to Division 5 of the Public Resources Code, relating to California Indians."
  },
+ "20272028 AB230": {
+  "authors": [
+   "Calderon"
+  ],
+  "chapter": null,
+  "hash": "d1f3975caac03987",
+  "last_action": "Introduced. To print.",
+  "last_action_date": "2026-12-17",
+  "mentions": [
+   "California Environmental Quality Act",
+   "PRC 21065"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act to amend Sections 1395, 1396, 1397, 1398, and 1410 of the Water Code, relating to water rights."
+ },
  "20272028 AB3": {
   "authors": [
    "Lee"
@@ -3941,5 +3957,19 @@
   "sections": [],
   "status": "Pending Referral",
   "title": "An act relating to land use."
+ },
+ "20272028 SB43": {
+  "authors": [
+   "Padilla"
+  ],
+  "chapter": null,
+  "hash": "c51935b835e80a66",
+  "last_action": "Introduced. To Com. on RLS. for assignment. To print.",
+  "last_action_date": "2026-12-17",
+  "sections": [
+   "PRC 21084"
+  ],
+  "status": "Pending Referral",
+  "title": "An act to amend Section 21084 of the Public Resources Code, and to amend Sections 945 and 945.5 of the Public Utilities Code, relating to data centers."
  }
 }
