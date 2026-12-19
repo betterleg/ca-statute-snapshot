@@ -3863,9 +3863,9 @@
    "Calderon"
   ],
   "chapter": null,
-  "hash": "d1f3975caac03987",
-  "last_action": "Introduced. To print.",
-  "last_action_date": "2026-12-17",
+  "hash": "31dc2db801a7c121",
+  "last_action": "From printer. May be heard in committee January 17.",
+  "last_action_date": "2026-12-18",
   "mentions": [
    "California Environmental Quality Act",
    "PRC 21065"
@@ -3873,6 +3873,21 @@
   "sections": [],
   "status": "Pending Referral",
   "title": "An act to amend Sections 1395, 1396, 1397, 1398, and 1410 of the Water Code, relating to water rights."
+ },
+ "20272028 AB234": {
+  "authors": [
+   "Calderon"
+  ],
+  "chapter": null,
+  "hash": "6db3b1c8998ae42e",
+  "last_action": "Introduced. To print.",
+  "last_action_date": "2026-12-18",
+  "mentions": [
+   "PRC 21073"
+  ],
+  "sections": [],
+  "status": "Pending Referral",
+  "title": "An act to add and repeal Article 17 (commencing with Section 12100.180) of Chapter 1.6 of Part 2 of Division 3 of Title 2 of the Government Code, relating to economic development."
  },
  "20272028 AB3": {
   "authors": [
@@ -3963,9 +3978,9 @@
    "Padilla"
   ],
   "chapter": null,
-  "hash": "c51935b835e80a66",
-  "last_action": "Introduced. To Com. on RLS. for assignment. To print.",
-  "last_action_date": "2026-12-17",
+  "hash": "d0cc552b13db6253",
+  "last_action": "From printer. May be acted upon on or after January 17.",
+  "last_action_date": "2026-12-18",
   "sections": [
    "PRC 21084"
   ],

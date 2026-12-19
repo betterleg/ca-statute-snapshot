@@ -1,0 +1,186 @@
+{
+ "authors": [
+  {
+   "contribution": "LEAD_AUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Calderon",
+   "party": "D",
+   "primary": true,
+   "type": "Legislator"
+  },
+  {
+   "contribution": "COAUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Alanis",
+   "party": "R",
+   "primary": false,
+   "type": "Legislator"
+  },
+  {
+   "contribution": "COAUTHOR",
+   "house": "ASSEMBLY",
+   "name": "Harabedian",
+   "party": "D",
+   "primary": false,
+   "type": "Legislator"
+  },
+  {
+   "contribution": "COAUTHOR",
+   "house": "SENATE",
+   "name": "Hurtado",
+   "party": "D",
+   "primary": false,
+   "type": "Legislator"
+  }
+ ],
+ "bill": "AB234",
+ "bill_id": "202720280AB234",
+ "bill_sections": [
+  {
+   "action": "SECTION 1. The Legislature finds and declares all of the following: (a) California is home to companies, national laboratories, universities, and skilled workers engaged in the research, design, manufacture, operation, and decommissioning of nuclear energy technologies, including fission and fusion technologies. (b) Section 800 of the Public Resources Code declares it the policy of the state to encourage the use of nuclear energy, geothermal resources, and other energy sources under development, wherever feasible, recognizing that this use has the potential to provide direct economic benefit to the public. (c) Other states, including Texas, Tennessee, Virginia, Kentucky, and Utah, have established offices, authorities, or councils to coordinate the development of their nuclear energy industries, and several have appropriated funds to attract nuclear energy businesses, supply chain manufacturers, and jobs. (d) Section 25302.2 of the Public Resources Code requires the State Energy Resources Conservation and Development Commission to assess, on or before January 1, 2028, the potential role of advanced nuclear technologies in supporting critical infrastructure and meeting statewide electricity needs. The assessment addresses system costs, reliability, siting, waste, and workforce, among other matters. Chapter 16.5 (commencing with Section 25995) of Division 15 of the Public Resources Code assigns the commission a fusion energy strategic plan that includes economic, workforce, and supply chain development. (e) A statewide inventory of the fission and fusion industries would help California identify which jobs, supplier contracts, and investments it can retain or attract, including when technologies developed in California are deployed elsewhere. (f) The Governor’s Office of Business and Economic Development (GO-Biz) serves the Governor as the lead entity for economic strategy and the marketing of California on issues relating to business development, private sector investment, and economic growth. Section 12099.8 of the Government Code directs the office to prepare industry strategies for strategic sectors identified in the California Jobs First State Economic Blueprint. (g) It is the intent of the Legislature that the growth of the nuclear energy industry in California benefit working families and host communities through skilled and trained jobs, apprenticeship programs, and in-state manufacturing. (h) It is the intent of the Legislature that GO-Biz bring industry, labor, tribes, and host communities together for a limited period to evaluate this economic opportunity and report publicly to the Governor and the Legislature. This work shall complement existing state economic development efforts and the commission’s nuclear assessment and fusion strategic plan. (i) It is the intent of the Legislature that this act not alter Section 25524.1 or 25524.2 of the Public Resources Code, or the jurisdiction of the State Energy Resources Conservation and Development Commission or the Public Utilities Commission.",
+   "paras": []
+  },
+  {
+   "action": "SEC. 2. Article 17 (commencing with Section 12100.180) is added to Chapter 1.6 of Part 2 of Division 3 of Title 2 of the Government Code, to read:",
+   "paras": [
+    "§12100.180. This article shall be known, and may be cited, as the California Nuclear Energy Task Force Act.",
+    "§12100.181. For purposes of this article, the following definitions apply:",
+    "(a) “Assessment” means the comprehensive assessment prepared by the Energy Commission pursuant to Section 25302.2 of the Public Resources Code, including any update to that assessment.",
+    "(b) “Director” means the Director of the Governor’s Office of Business and Economic Development.",
+    "(c) “Energy Commission” means the State Energy Resources Conservation and Development Commission.",
+    "(d) “GO-Biz” means the Governor’s Office of Business and Economic Development.",
+    "(e) “Nuclear energy industry” means the businesses, research and educational institutions, and workers engaged in the research, design, licensing, manufacture, construction, operation, fuel supply, and fuel cycle services, including the storage and transportation of spent fuel, maintenance, or decommissioning of nuclear fission or fusion energy technologies, and the businesses that supply goods or services to them.",
+    "(f) “Task force” means the California Nuclear Energy Task Force established pursuant to Section 12100.182.",
+    "§12100.182. (a) The California Nuclear Energy Task Force is hereby established within GO-Biz.",
+    "(b) The task force shall consist of the following 18 voting members:",
+    "(1) The director, or the director’s designee, who shall serve as chair.",
+    "(2) The Chair of the Energy Commission, or the chair’s designee.",
+    "(3) The President of the Public Utilities Commission, or the president’s designee.",
+    "(4) The Secretary of Labor and Workforce Development, or the secretary’s designee.",
+    "(5) A representative of the Independent System Operator, designated by its chief executive officer.",
+    "(6) A representative of the University of California, designated by the President of the University of California, if the president chooses to designate a representative.",
+    "(7) A representative of the California Community Colleges, designated by the Chancellor of the California Community Colleges.",
+    "(8) Nine members appointed by the Governor, as follows:",
+    "(A) One representative of an electrical corporation, as defined in Section 218 of the Public Utilities Code.",
+    "(B) One representative of a local publicly owned electric utility, as defined in Section 224.3 of the Public Utilities Code.",
+    "(C) One representative of a business that designs or develops nuclear fission reactors and that maintains its headquarters or substantial operations in California.",
+    "(D) One representative of a business engaged in the nuclear energy supply chain or in fusion energy development that maintains substantial operations in California.",
+    "(E) One representative of a national laboratory located in California.",
+    "(F) One representative of a city or county in which a nuclear powerplant or an independent spent fuel storage installation is located.",
+    "(G) One representative of a California Native American tribe, as defined in Section 21073 of the Public Resources Code.",
+    "(H) One representative of a port or of a business that is a large industrial or commercial user of energy.",
+    "(I) One representative of a nonprofit organization that represents ratepayer, environmental, or public health interests.",
+    "(9) One member appointed by the Senate Committee on Rules, who shall represent a labor organization whose members work in the building and construction trades.",
+    "(10) One member appointed by the Speaker of the Assembly, who shall represent a labor organization whose members operate or maintain electrical generation facilities.",
+    "(c) The task force shall also include the following two nonvoting members, who shall participate to the extent that participation is not incompatible with their positions as Members of the Legislature:",
+    "(1) One Member of the Senate, appointed by the Senate Committee on Rules.",
+    "(2) One Member of the Assembly, appointed by the Speaker of the Assembly.",
+    "(d) Appointments and designations shall be made on or before March 1, 2028. The task force shall hold its first meeting on or before April 1, 2028, and shall meet at least quarterly thereafter.",
+    "(e) Appointed members shall serve at the pleasure of the appointing authority. A vacancy shall be filled in the same manner as the original appointment.",
+    "(f) Members shall serve without compensation, but may be reimbursed for actual and necessary expenses incurred in the performance of their duties.",
+    "(g) A majority of the voting members shall constitute a quorum.",
+    "(h) Meetings of the task force shall be subject to the Bagley-Keene Open Meeting Act (Article 9 (commencing with Section 11120) of Chapter 1 of Part 1). At least one meeting each year shall be held in a county in which a nuclear powerplant or an independent spent fuel storage installation is located.",
+    "(i) A member shall disclose a financial interest in a matter before the task force and recuse from discussion, evaluation, recommendation, and voting on a contract for which the member, the member’s employer, or an entity the member represents is a bidder or proposed subcontractor. The same duties apply to a decision that would confer a direct, particular financial benefit on the member or such an entity. The minutes shall record the disclosure and recusal. This subdivision supplements any stricter requirement of applicable law.",
+    "§12100.183. The task force shall do all of the following:",
+    "(a) Prepare and maintain an inventory of the nuclear energy industry in California, including businesses, employment, wages, capital investment, research institutions and their research funding by source, research and test facilities available to industry, and education and training programs, including degree programs and graduates. The inventory shall distinguish fission and fusion activities and identify shared suppliers, skills, and training programs without counting the same activity twice.",
+    "(b) Conduct the economic scenario analysis described in Section 12100.184.",
+    "(c) Assess workforce and supply chain needs, including apprenticeships, manufacturing skills and opportunities for in-state suppliers. In evaluating construction, operation and maintenance of nuclear powerplants, the task force shall use the skilled and trained workforce definition referenced in paragraph (4) of subdivision (b) of Section 25302.2 of the Public Resources Code and draw upon the assessment when available.",
+    "(d) Compare California’s competitiveness with that of other states in attracting and retaining nuclear energy businesses, including the policies, programs, and incentives that other states have adopted.",
+    "(e) Identify federal funding, financing, and partnership opportunities available to the state, local governments, tribes, businesses, and research institutions, and recommend actions to secure them.",
+    "(f) Identify state and local permitting and regulatory processes, other than the certification of nuclear powerplants, that affect nuclear energy businesses in California, and recommend ways to make those processes clearer and more efficient.",
+    "(g) Identify ways to strengthen collaboration among national laboratories, universities, and businesses in California, including technology transfer and commercialization, industry access to research and test facilities, and the supply of graduates in engineering and related fields.",
+    "(h) Solicit public input, including from host communities, California Native American tribes, labor organizations, ratepayer advocates, and environmental and environmental justice organizations.",
+    "(i) Advise the Governor and the Legislature on matters within the scope of this article.",
+    "§12100.184. (a) The task force shall conduct an economic scenario analysis that projects the economic impacts of the nuclear energy industry in California under a range of scenarios. For each alternative scenario, it shall report the change from the current law baseline over a common period. It shall identify activities shared across scenarios and avoid double counting.",
+    "(b) The scenarios shall include, at a minimum, all of the following:",
+    "(1) A current law baseline that describes expected industry activity, including out-of-state sales and operation of existing facilities, under state law and authorizations in effect on the date specified in the analysis.",
+    "(2) One or more scenarios reflecting alternative operating periods for existing nuclear powerplants, including operation through the term of their federal licenses. The analysis shall identify any additional state approvals assumed.",
+    "(3) One or more scenarios in which nuclear energy technologies designed or manufactured in California are deployed outside the state.",
+    "(4) One or more scenarios assuming a change in state law that permits deployment of advanced nuclear fission technologies in California, including at existing or former nuclear powerplant sites and for uses such as port operations, water desalination and recycling, industrial process heat, and data centers. The task force shall begin modeling these scenarios only after the Energy Commission publishes the assessment and shall use its findings.",
+    "(c) For each scenario, the analysis shall estimate, to the extent data allow, all of the following:",
+    "(1) Direct, indirect, and induced employment and wages in California, reporting temporary construction employment in job years separately from ongoing annual employment in full-time equivalents.",
+    "(2) Capital investment, including the amount and share of project spending retained in California.",
+    "(3) State and local tax revenues and the identifiable costs to state and local governments of grants, tax incentives, and other public assistance assumed under the scenario. The analysis shall report those costs separately and show the estimated fiscal effect after those costs, identifying material costs that could not be quantified.",
+    "(4) Supply chain and manufacturing activity.",
+    "(5) Effects on regions and communities, including host communities and disadvantaged communities.",
+    "(6) Research and development spending in California, including federal and private research funding received by laboratories, universities, and businesses.",
+    "(d) The task force shall use the findings of the assessment with respect to system costs and ratepayer impacts, and shall not prepare independent estimates of those matters.",
+    "(e) The analysis shall state its assumptions, data sources, limitations, and material uncertainties. GO-Biz shall publish the proposed methodology and baseline assumptions for at least 30 days of public comment before finalizing them or issuing scenario estimates. The strategy shall explain material changes made in response to comments. GO-Biz may contract with the University of California, the California State University, a national laboratory, or another qualified independent entity. Subject to Sections 12100.186 and 12100.187, GO-Biz may begin inventory and methodological work before the first meeting.",
+    "(f) A scenario analyzed pursuant to this section is an analytical projection and shall not be construed as a recommendation of the task force or of the state regarding the siting, certification, or procurement of any nuclear powerplant.",
+    "§12100.185. (a) On or before July 1, 2028, the task force shall submit to the Governor and the Legislature a preliminary inventory of the industry, identifying data gaps and proposed assumptions for the scenario analysis.",
+    "(b) On or before March 1, 2029, the task force shall submit to the Governor and the Legislature a California Nuclear Economic Strategy that includes all of the following:",
+    "(1) The results of the economic scenario analysis, subject to subdivision (d).",
+    "(2) The assessments, comparisons, and findings made pursuant to subdivisions (c) to (h), inclusive, of Section 12100.183.",
+    "(3) An analysis of how the economic benefits of the nuclear energy industry can reach workers, host communities, and disadvantaged communities, including through apprenticeship programs, the employment of a skilled and trained workforce, and in-state manufacturing.",
+    "(4) Recommendations for the Governor and the Legislature.",
+    "(c) On or before March 1 of each year from 2030 to 2032, inclusive, the task force shall submit to the Governor and the Legislature an update to the strategy. The March 1, 2030, update shall incorporate the relevant findings of the Energy Commission’s fusion strategic plan under Section 25995 of the Public Resources Code. If the plan has not been published, the task force shall incorporate those findings in the first subsequent update after publication.",
+    "(d) Each report shall take account of the Energy Commission’s published assessment and recommendations under Section 25302.2 of the Public Resources Code to the extent relevant. If the assessment is delayed, the task force shall proceed with the inventory and other work independent of the assessment. It shall identify any deferred deployment analysis in the strategy and publish a supplement within six months after publication of the assessment, subject to the repeal of this article.",
+    "(e) A report submitted to the Legislature pursuant to this section shall be submitted in compliance with Section 9795. GO-Biz shall post each report on its internet website.",
+    "§12100.186. (a) The director shall designate an employee of GO-Biz to serve as the nuclear energy industry liaison. The liaison shall serve as a point of contact for businesses, local governments, tribes, and workers regarding state programs, permits, and federal funding opportunities related to the nuclear energy industry.",
+    "(b) GO-Biz and the Energy Commission shall coordinate their work under this article, Section 25302.2 of the Public Resources Code, the fusion assessment under Section 25302.4 of the Public Resources Code, and Chapter 16.5 (commencing with Section 25995) of Division 15 of the Public Resources Code. GO-Biz shall share inventory data and findings relevant to the commission’s fusion strategic plan, consistent with applicable disclosure laws. The task force shall rely on the commission’s fusion commercialization and deployment work and shall not undertake a separate fusion commercialization strategy.",
+    "(c) Upon request of the task force, a state agency shall provide information and assistance within its existing resources.",
+    "§12100.187. (a) (1) There is hereby established in the State Treasury the California Nuclear Energy Task Force Fund, to be administered by GO-Biz, for the purposes of this article.",
+    "(2) GO-Biz may apply for and accept federal funds, and may accept grants and contributions from other public or private sources, for deposit within the California Nuclear Energy Task Force Fund and the purposes of this article.",
+    "(b) GO-Biz shall provide staff support to the task force.",
+    "(c) A contributor shall not direct or control the work or conclusions of the task force. GO-Biz shall not accept a contribution conditioned on the selection of a contractor or on a particular methodology, finding, or recommendation.",
+    "(d) Except for the funding notices required by subdivision (e), implementation of this article is contingent upon an appropriation by the Legislature for its purposes in the annual Budget Act or another statute, or receipt of funds pursuant to subdivision (a) that the director determines are sufficient.",
+    "(e) If sufficient funds are unavailable by February 1, 2028, or the director thereafter determines that insufficient funds will prevent a deadline from being met, the director shall notify the Governor and the Legislature within 30 days, identify the affected work, and give an estimate of the resources required. Upon securing sufficient funding, the director shall publish and transmit a schedule for completing any overdue duties as soon as practicable. Funding delays do not extend the repeal date.",
+    "§12100.188. Nothing in this article shall be construed to do any of the following:",
+    "(a) Amend, repeal, or supersede Section 25524.1 or 25524.2 of the Public Resources Code.",
+    "(b) Authorize the siting, certification, or construction of any nuclear powerplant.",
+    "(c) Alter the jurisdiction or duties of the Energy Commission, the Public Utilities Commission, the Independent System Operator, or any other public agency.",
+    "(d) Limit or prejudge the assessment or any update to it.",
+    "§12100.189. This article shall remain in effect only until January 1, 2033, and as of that date is repealed."
+   ]
+  }
+ ],
+ "chapter": null,
+ "digest": [
+  "Existing law establishes the Governor’s Office of Business and Economic Development (GO-Biz) to serve the Governor as the lead entity for economic strategy and the marketing of California on issues relating to business development, private sector investment, and economic growth. Existing law authorizes GO-Biz to make recommendations to the Governor and the Legislature on new state policies and to provide data, information, and assistance, as specified.",
+  "Existing law requires the Energy Commission, on or before January 1, 2028, to prepare a comprehensive assessment of the potential role for advanced nuclear technologies in California. Existing law also requires the Energy Commission to develop a strategic plan for the development of fusion energy in California, as specified, and submit that plan to the Legislature by December 31, 2029.",
+  "This bill would enact the California Nuclear Energy Task Force Act, which would establish the California Nuclear Energy Task Force within GO-Biz, comprised of 18 voting members and 2 nonvoting members, as specified, and would set forth its powers and duties, including preparing and maintaining an inventory of the nuclear energy industry in California and conducting an economic scenario analysis, as specified.",
+  "This bill would require the task force to submit various reports to the Governor and the Legislature at specified deadlines and intervals. The bill would also require the Director of GO-Biz to designate an employee of GO-Biz to serve as nuclear energy industry liaison. The bill would established the California Nuclear Energy Task Force Fund, to be administered by GO-Biz, for the purposes of its provisions, would authorize GO-Biz to apply for and accept federal funds, and to accept grants and contributions from other public or private sources, for deposit within that fund. The bill would make implementation of its provisions contingent upon appropriation by the Legislature, as specified.",
+  "The bill would repeal its provisions on January 1, 2033."
+ ],
+ "hash": "6db3b1c8998ae42e",
+ "history": [
+  {
+   "action": "Introduced. To print.",
+   "chamber": "A",
+   "date": "2026-12-18"
+  }
+ ],
+ "house": "Assembly",
+ "latest_version": {
+  "action": "Introduced",
+  "date": "2026-12-18",
+  "id": "20270AB23499INT",
+  "num": "99"
+ },
+ "location": "",
+ "location_name": "",
+ "mentions": {
+  "names": [],
+  "sections": [
+   {
+    "code": "PRC",
+    "sec": "21073"
+   }
+  ]
+ },
+ "sections": [],
+ "session": "20272028",
+ "status": "Pending Referral",
+ "subject": "GO-Biz: California Nuclear Energy Task Force.",
+ "title": "An act to add and repeal Article 17 (commencing with Section 12100.180) of Chapter 1.6 of Part 2 of Division 3 of Title 2 of the Government Code, relating to economic development.",
+ "urgency": "No",
+ "versions": [
+  {
+   "action": "Introduced",
+   "date": "2026-12-18",
+   "id": "20270AB23499INT",
+   "num": "99"
+  }
+ ],
+ "votes": []
+}
