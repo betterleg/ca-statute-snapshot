@@ -1,8 +1,8 @@
 {
- "started": "2026-12-30T23:59:12+00:00",
+ "started": "2026-12-31T20:42:28+00:00",
  "result": "built",
- "source": "pubinfo_daily_Wed.zip",
- "last_modified": "Wed, 30 Dec 2026 12:20:10 GMT",
+ "source": "pubinfo_daily_Thu.zip",
+ "last_modified": "Thu, 31 Dec 2026 12:20:11 GMT",
  "bills": 10,
- "finished": "2026-12-30T23:59:17+00:00"
+ "finished": "2026-12-31T20:42:33+00:00"
 }
